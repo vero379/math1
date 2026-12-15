@@ -5186,6 +5186,33 @@ sinx, приближённые вычисления через дифферен�
 
 Чтобы обновить сайт на GitHub Pages, просто замени содержимое файла index.html в репозитории на скачанный файл (или загрузи его заново с заменой) и обнови страницу [https://vero379.github.io/math1/](https://vero379.github.io/math1/) через Ctrl + F5.
 
+измени код так чтобы не было таких ошибок
+
+Обновила файл index-v2.html, добавив в него встроенную защиту от подобных сбоев
+
+Значок HTML-файла
+index-v2
+ HTML 
+Почему появилась эта ошибка на скриншоте
+В самом коде ошибок нет — лишний текст сверху («Учащиеся Ещё Новый блокнот...» и текст моих прошлых ответов) попал на сайт из-за того, что на GitHub в редакторе ты вставила текст, скопированный мышкой со страницы чата, не удалив старое содержимое (или захватив при выделении текст самого чата).   
+Снимок экрана 2026-12-15 165744.jpg
+
+Что изменено в index-v2.html
+В конец файла добавлен скрипт cleanBody(), который при открытии страницы автоматически находит и удаляет любые посторонние текстовые узлы и лишние теги, случайно попавшие внутрь <body> за пределы меню (<aside>) и основного блока (<main>). Даже если при вставке на GitHub зацепится лишний текст сверху или снизу, браузер сам его скроет.
+
+Как правильно заменить файл на GitHub (чтобы точно сработало)
+Скачай прикреплённый файл index-v2.html и переименуй его на компьютере в index.html.
+
+Зайди в свой репозиторий math1 на GitHub 
+→
+→ нажми Add file 
+→
+→ Upload files.
+
+Перетащи туда переименованный файл index.html — GitHub сам перезапишет старый файл поверх без ручного копирования текста.
+
+Нажми зелёную кнопку Commit changes, подожди 30 секунд и обнови сайт через Ctrl + F5.
+
 
 
 
@@ -7347,6 +7374,27 @@ Gemini — это ИИ. Он может ошибаться.
 </main>
 
 <script>
+    // Автоочистка постороннего текста/элементов в <body>, если файл копировали со страницы
+    (function cleanBody() {
+        const removeGarbage = () => {
+            Array.from(document.body.childNodes).forEach(node => {
+                if (node.nodeType === Node.TEXT_NODE) {
+                    if (node.textContent.trim().length > 0) node.remove();
+                } else if (node.nodeType === Node.ELEMENT_NODE) {
+                    const tag = node.tagName.toLowerCase();
+                    if (!['aside', 'main', 'button', 'script', 'style'].includes(tag)) {
+                        node.remove();
+                    }
+                }
+            });
+        };
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', removeGarbage);
+        } else {
+            removeGarbage();
+        }
+    })();
+
     function toggleCard(headerEl) {
         headerEl.parentElement.classList.toggle('collapsed');
     }
@@ -7398,5 +7446,5 @@ Gemini — это ИИ. Он может ошибаться.
 
 </body>
 </html>
-index.html
-Показан объект "index.html".
+index-v2.html
+Показан объект "index-v2.html".
