@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Математический анализ (1 семестр) — Экзаменационные билеты ПМ-2603</title>
+    <!-- MathJax для рендеринга математических формул -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+    <style>
+        :root {
+            --bg-primary: #f8fafc;
+            --bg-secondary: #ffffff;
+            --bg-sidebar: #0f172a;
+            --text-primary: #1e293b;
+            --text-secondary: #475569;
+            --text-sidebar: #cbd5e1;
+            --accent: #2563eb;
+            --accent-hover: #1d4ed8;
+            --accent-light: #eff6ff;
+            --border: #e2e8f0;
+            --yt-red: #dc2626;
+            --yt-bg: #fef2f2;
+            --yt-border: #fecaca;
+            --formula-bg: #f1f5f9;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        [data-theme="dark"] {
+            --bg-primary: #0b1120;
+            --bg-secondary: #1e293b;
+            --bg-sidebar: #020617;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --text-sidebar: #94a3b8;
+            --accent: #3b82f6;
+            --accent-hover: #60a5fa;
+            --accent-light: #1e3a8a33;
+            --border: #334155;
+            --yt-red: #f87171;
+            --yt-bg: #450a0a66;
+            --yt-border: #7f1d1d;
+            --formula-bg: #0f172a;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.65;
+            display: flex;
+            min-height: 100vh;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        /* Боковая навигация */
+        .sidebar {
+            width: 320px;
+            background-color: var(--bg-sidebar);
+            color: var(--text-sidebar);
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            overflow-y: auto;
+            padding: 1.5rem 1rem;
+            border-right: 1px solid #1e293b;
+            z-index: 100;
+            transition: transform 0.3s ease;
+        }
+
+        .sidebar-header {
+            padding-bottom: 1rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .sidebar-header h2 {
+            color: #ffffff;
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .sidebar-header p {
+            font-size: 0.82rem;
+            color: #94a3b8;
+        }
+
+        .nav-section {
+            margin-bottom: 1.25rem;
+        }
+
+        .nav-section-title {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #64748b;
+            font-weight: 700;
+            padding: 0 0.5rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .nav-list {
+            list-style: none;
+        }
+
+        .nav-list li a {
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+            padding: 0.38rem 0.5rem;
+            color: var(--text-sidebar);
+            text-decoration: none;
+            font-size: 0.85rem;
+            border-radius: 6px;
+            transition: background-color 0.15s, color 0.15s;
+        }
+
+        .nav-list li a:hover {
+            background-color: #1e293b;
+            color: #ffffff;
+        }
+
+        .nav-num {
+            color: #60a5fa;
+            font-weight: 600;
+            min-width: 1.4rem;
+        }
+
+        /* Основной контент */
+        .main-content {
+            margin-left: 320px;
+            flex: 1;
+            padding: 2rem 3rem;
+            max-width: 1100px;
+        }
+
+        /* Верхняя панель управления */
+        .top-bar {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        .title-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        .title-row h1 {
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            line-height: 1.25;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-top: 0.35rem;
+        }
+
+        .controls {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .search-box {
+            flex: 1;
+            min-width: 240px;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 0.65rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .search-box input:focus {
+            border-color: var(--accent);
+        }
+
+        .btn {
+            padding: 0.6rem 1rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .btn:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        /* Секции и карточки билетов */
+        .section-banner {
+            margin: 2.5rem 0 1.25rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--accent);
+        }
+
+        .section-banner h2 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .ticket-card {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            margin-bottom: 1.25rem;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            scroll-margin-top: 1.5rem;
+        }
+
+        .ticket-header {
+            padding: 1.15rem 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            user-select: none;
+            transition: background-color 0.15s;
+        }
+
+        .ticket-header:hover {
+            background-color: var(--accent-light);
+        }
+
+        .ticket-title-wrap {
+            display: flex;
+            align-items: baseline;
+            gap: 0.75rem;
+        }
+
+        .ticket-badge {
+            background-color: var(--accent);
+            color: #ffffff;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 0.2rem 0.6rem;
+            border-radius: 6px;
+            white-space: nowrap;
+        }
+
+        .ticket-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .chevron {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            transition: transform 0.25s ease;
+        }
+
+        .ticket-card.collapsed .chevron {
+            transform: rotate(-90deg);
+        }
+
+        .ticket-card.collapsed .ticket-body {
+            display: none;
+        }
+
+        .ticket-body {
+            padding: 0 1.5rem 1.5rem;
+            border-top: 1px solid var(--border);
+            padding-top: 1.25rem;
+        }
+
+        .ticket-body p {
+            margin-bottom: 0.85rem;
+        }
+
+        .ticket-body ul, .ticket-body ol {
+            margin: 0.5rem 0 1rem 1.5rem;
+        }
+
+        .ticket-body li {
+            margin-bottom: 0.45rem;
+        }
+
+        .formula-box {
+            background-color: var(--formula-bg);
+            border-left: 4px solid var(--accent);
+            padding: 0.85rem 1.1rem;
+            border-radius: 0 8px 8px 0;
+            margin: 0.85rem 0;
+            overflow-x: auto;
+        }
+
+        .proof-box {
+            background-color: var(--bg-primary);
+            border: 1px dashed var(--border);
+            border-radius: 8px;
+            padding: 0.9rem 1.1rem;
+            margin: 0.85rem 0;
+        }
+
+        .proof-title {
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 0.35rem;
+            display: block;
+        }
+
+        table.custom-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            font-size: 0.92rem;
+        }
+
+        table.custom-table th, table.custom-table td {
+            border: 1px solid var(--border);
+            padding: 0.65rem 0.85rem;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        table.custom-table th {
+            background-color: var(--formula-bg);
+            font-weight: 700;
+        }
+
+        /* Блок YouTube */
+        .yt-box {
+            margin-top: 1.15rem;
+            padding: 0.85rem 1rem;
+            background-color: var(--yt-bg);
+            border: 1px solid var(--yt-border);
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .yt-label {
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--yt-red);
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .yt-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+
+        .yt-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.35rem 0.75rem;
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--yt-border);
+            border-radius: 6px;
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 500;
+            transition: all 0.15s;
+        }
+
+        .yt-link:hover {
+            border-color: var(--yt-red);
+            color: var(--yt-red);
+            transform: translateY(-1px);
+        }
+
+        /* Мобильная кнопка меню */
+        .mobile-toggle {
+            display: none;
+            position: fixed;
+            bottom: 1.25rem;
+            right: 1.25rem;
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 0.75rem 1.2rem;
+            font-weight: 700;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+            z-index: 200;
+            cursor: pointer;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        @media (max-width: 960px) {
+            .sidebar {
+                transform: translateX(-100%);
+            }
+            .sidebar.open {
+                transform: translateX(0);
+            }
+            .main-content {
+                margin-left: 0;
+                padding: 1.25rem;
+            }
+            .mobile-toggle {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<button class="mobile-toggle" onclick="toggleSidebar()">☰ Билеты</button>
+
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <h2>Матан · 1 семестр</h2>
+        <p>Группа ПМ-2603 · 33 билета</p>
+    </div>
+
+    <div class="nav-section">
+        <div class="nav-section-title">I. Множества и функции</div>
+        <ul class="nav-list">
+            <li><a href="#q1" onclick="closeSidebar()"><span class="nav-num">1.</span> Понятие множества и операции</a></li>
+            <li><a href="#q2" onclick="closeSidebar()"><span class="nav-num">2.</span> Понятие функции, инъекция/сюръекция/биекция</a></li>
+            <li><a href="#q3" onclick="closeSidebar()"><span class="nav-num">3.</span> Принцип математической индукции</a></li>
+            <li><a href="#q4" onclick="closeSidebar()"><span class="nav-num">4.</span> Вещественные числа и полнота</a></li>
+            <li><a href="#q5" onclick="closeSidebar()"><span class="nav-num">5.</span> Ограниченные множества, sup и inf</a></li>
+        </ul>
+    </div>
+
+    <div class="nav-section">
+        <div class="nav-section-title">II. Последовательности</div>
+        <ul class="nav-list">
+            <li><a href="#q6" onclick="closeSidebar()"><span class="nav-num">6.</span> Числовая последовательность</a></li>
+            <li><a href="#q7" onclick="closeSidebar()"><span class="nav-num">7.</span> Предел последовательности и свойства</a></li>
+            <li><a href="#q8" onclick="closeSidebar()"><span class="nav-num">8.</span> Арифметические свойства предела</a></li>
+            <li><a href="#q9" onclick="closeSidebar()"><span class="nav-num">9.</span> Предельный переход в неравенстве</a></li>
+            <li><a href="#q10" onclick="closeSidebar()"><span class="nav-num">10.</span> Теорема «о двух милиционерах»</a></li>
+            <li><a href="#q11" onclick="closeSidebar()"><span class="nav-num">11.</span> Фундаментальные и критерий Коши</a></li>
+            <li><a href="#q12" onclick="closeSidebar()"><span class="nav-num">12.</span> Подпоследовательности, Больцано-Вейерштрасс</a></li>
+            <li><a href="#q13" onclick="closeSidebar()"><span class="nav-num">13.</span> Монотонные последовательности</a></li>
+        </ul>
+    </div>
+
+    <div class="nav-section">
+        <div class="nav-section-title">III. Предел и непрерывность</div>
+        <ul class="nav-list">
+            <li><a href="#q14" onclick="closeSidebar()"><span class="nav-num">14.</span> Предел функции по Коши и по Гейне</a></li>
+            <li><a href="#q15" onclick="closeSidebar()"><span class="nav-num">15.</span> Односторонние и бесконечные пределы</a></li>
+            <li><a href="#q16" onclick="closeSidebar()"><span class="nav-num">16.</span> Первый замечательный предел</a></li>
+            <li><a href="#q17" onclick="closeSidebar()"><span class="nav-num">17.</span> Второй замечательный предел</a></li>
+            <li><a href="#q18" onclick="closeSidebar()"><span class="nav-num">18.</span> Непрерывность в точке и элем. функций</a></li>
+            <li><a href="#q19" onclick="closeSidebar()"><span class="nav-num">19.</span> Локальные свойства непрерывных</a></li>
+            <li><a href="#q20" onclick="closeSidebar()"><span class="nav-num">20.</span> Вейерштрасс, Больцано-Коши, Кантор</a></li>
+            <li><a href="#q21" onclick="closeSidebar()"><span class="nav-num">21.</span> Точки разрыва и их классификация</a></li>
+            <li><a href="#q22" onclick="closeSidebar()"><span class="nav-num">22.</span> Сравнение БМВ, O-символика</a></li>
+        </ul>
+    </div>
+
+    <div class="nav-section">
+        <div class="nav-section-title">IV. Производная и дифференциал</div>
+        <ul class="nav-list">
+            <li><a href="#q23" onclick="closeSidebar()"><span class="nav-num">23.</span> Определение производной</a></li>
+            <li><a href="#q24" onclick="closeSidebar()"><span class="nav-num">24.</span> Геометрический смысл производной</a></li>
+            <li><a href="#q25" onclick="closeSidebar()"><span class="nav-num">25.</span> Механический смысл производной</a></li>
+            <li><a href="#q26" onclick="closeSidebar()"><span class="nav-num">26.</span> Дифференцируемость и дифференциал</a></li>
+            <li><a href="#q27" onclick="closeSidebar()"><span class="nav-num">27.</span> Правила дифференцирования</a></li>
+            <li><a href="#q28" onclick="closeSidebar()"><span class="nav-num">28.</span> Односторонние производные</a></li>
+        </ul>
+    </div>
+
+    <div class="nav-section">
+        <div class="nav-section-title">V. Теоремы дифф. исчисления</div>
+        <ul class="nav-list">
+            <li><a href="#q29" onclick="closeSidebar()"><span class="nav-num">29.</span> Экстремум. Теорема Ферма</a></li>
+            <li><a href="#q30" onclick="closeSidebar()"><span class="nav-num">30.</span> Теорема Ролля</a></li>
+            <li><a href="#q31" onclick="closeSidebar()"><span class="nav-num">31.</span> Теорема Лагранжа</a></li>
+            <li><a href="#q32" onclick="closeSidebar()"><span class="nav-num">32.</span> Теорема Коши</a></li>
+            <li><a href="#q33" onclick="closeSidebar()"><span class="nav-num">33.</span> Правило Лопиталя</a></li>
+        </ul>
+    </div>
+</aside>
+
+<main class="main-content">
+    <div class="top-bar">
+        <div class="title-row">
+            <div>
+                <h1>Математический анализ (1 семестр)</h1>
+                <p class="subtitle">Подробные ответы на экзаменационные билеты группы ПМ-2603 (по конспекту лекций + видеоразборы)</p>
+            </div>
+            <div class="controls">
+                <button class="btn" onclick="toggleAll(false)">Развернуть все</button>
+                <button class="btn" onclick="toggleAll(true)">Свернуть все</button>
+                <button class="btn" onclick="toggleTheme()" id="themeBtn">🌙 Тёмная тема</button>
+            </div>
+        </div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Поиск по номеру билета, теореме или определению (например: Коши, супремум, Лопиталь)..." oninput="filterTickets()">
+        </div>
+    </div>
+
+    <!-- РАЗДЕЛ I -->
+    <div class="section-banner">
+        <h2>Раздел I. Множества, вещественные числа и функции</h2>
+    </div>
+
+    <!-- Вопрос 1 -->
+    <article class="ticket-card" id="q1">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 1</span>
+                <h3 class="ticket-title">Понятие множества, операции над ними (объединение, пересечение, разность, дополнение, декартово произведение)</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Множество</strong> — это совокупность элементов, объединённых по какому-либо общему признаку. Множества обозначаются заглавными буквами ($A, B, U$), а его элементы — строчными ($x, y$).</p>
+            <p>Принадлежность элемента записывается как $x \in X$, непринадлежность — $x \notin X$. Множество, не содержащее ни одного элемента, называется <strong>пустым</strong> ($\varnothing$).</p>
+            <p>Если любой элемент множества $A$ является элементом множества $C$, то $A$ называется <strong>подмножеством</strong> $C$ ($A \subset C$ или $A \subseteq C$). Множества <strong>равны</strong> ($A = C$), если $A \subseteq C$ и $C \subseteq A$. Множество $U$ называется <strong>универсальным</strong>, если все рассматриваемые в данной задаче множества являются его подмножествами.</p>
+            <ul>
+                <li><strong>Объединение (сумма) $A \cup B$:</strong> множество элементов, принадлежащих хотя бы одному из множеств $A$ или
