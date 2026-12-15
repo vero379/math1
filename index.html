@@ -4,16 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Математический анализ (1 семестр) — Экзаменационные билеты ПМ-2603</title>
-    <script>
-        window.MathJax = {
-            tex: {
-                inlineMath: [['$', '$'], ['\\(', '\\)']],
-                displayMath: [['$$', '$$'], ['\\[', '\\]']]
-            },
-            svg: { fontCache: 'global' }
-        };
-    </script>
-    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+    <!-- KaTeX для быстрого и надёжного рендеринга формул без пропадания символов -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false},
+                {left: '\\(', right: '\\)', display: false},
+                {left: '\\[', right: '\\]', display: true}
+            ],
+            throwOnError: false
+        });"></script>
     <style>
         :root {
             --bg-primary: #f8fafc;
@@ -330,6 +333,7 @@
             padding: 1.35rem 1.6rem 1.6rem;
             border-top: 1px solid var(--border);
             overflow-wrap: break-word;
+            max-width: 100%;
         }
 
         .ticket-body p {
@@ -344,20 +348,17 @@
             margin-bottom: 0.5rem;
         }
 
-        mjx-container {
-            max-width: 100% !important;
-            overflow-x: auto !important;
-            overflow-y: hidden !important;
-            padding: 2px 0;
-        }
-        mjx-container[display="true"] {
-            display: block !important;
-            margin: 0.75rem 0 !important;
-        }
-        .ticket-body, .proof-box, .formula-box, .example-box, .note-box {
+        /* Настройки для KaTeX чтобы длинные формулы не вылезали за поля */
+        .katex-display {
             max-width: 100%;
-            overflow-wrap: break-word;
-            word-wrap: break-word;
+            overflow-x: auto;
+            overflow-y: hidden;
+            padding: 0.35rem 0;
+            margin: 0.65rem 0 !important;
+        }
+
+        .katex {
+            font-size: 1.05em;
         }
 
         .formula-box {
@@ -367,12 +368,14 @@
             border-radius: 0 8px 8px 0;
             margin: 0.9rem 0;
             overflow-x: auto;
+            max-width: 100%;
         }
 
         .math-line {
             text-align: center;
             margin: 0.65rem 0;
             overflow-x: auto;
+            max-width: 100%;
         }
 
         .proof-box {
@@ -382,6 +385,7 @@
             padding: 1rem 1.15rem;
             margin: 0.95rem 0;
             overflow-x: auto;
+            max-width: 100%;
         }
 
         .proof-title {
@@ -398,6 +402,7 @@
             padding: 0.9rem 1.15rem;
             margin: 0.95rem 0;
             overflow-x: auto;
+            max-width: 100%;
         }
 
         .example-title {
@@ -413,6 +418,7 @@
             border-radius: 8px;
             padding: 0.85rem 1.1rem;
             margin: 0.9rem 0;
+            max-width: 100%;
         }
 
         .note-title {
@@ -1687,11 +1693,8 @@
             </ul>
 
             <div class="example-box">
-                <span class="example-title">Пример вывода по определению из конспекта (стр. 38): $( \sin x )' = \cos x$</span>
-                $$\begin{aligned}
-                (\sin x)' &= \lim_{\Delta x \to 0} \frac{\sin(x + \Delta x) - \sin x}{\Delta x} = \lim_{\Delta x \to 0} \frac{2 \sin\frac{\Delta x}{2} \cos\left(x + \frac{\Delta x}{2}\right)}{\Delta x} = \\
-                &= \lim_{\Delta x \to 0} \frac{\sin(\Delta x / 2)}{\Delta x / 2} \cdot \lim_{\Delta x \to 0} \cos\left(x + \frac{\Delta x}{2}\right) = 1 \cdot \cos x = \cos x
-                \end{aligned}$$
+                <span class="example-title">Пример вывода по определению из конспекта (стр. 38): $(\sin x)' = \cos x$</span>
+                $$(\sin x)' = \lim_{\Delta x \to 0} \frac{\sin(x + \Delta x) - \sin x}{\Delta x} = \lim_{\Delta x \to 0} \frac{2 \sin\frac{\Delta x}{2} \cos\left(x + \frac{\Delta x}{2}\right)}{\Delta x} = \lim_{\Delta x \to 0} \frac{\sin(\Delta x / 2)}{\Delta x / 2} \cdot \lim_{\Delta x \to 0} \cos\left(x + \frac{\Delta x}{2}\right) = 1 \cdot \cos x = \cos x$$
             </div>
 
             <div class="yt-box">
@@ -2174,13 +2177,11 @@
     // Полная очистка любого постороннего текста до/внутри <html> и <body>
     (function cleanDocument() {
         const clean = () => {
-            // Чистим узлы вне <head> и <body>
             Array.from(document.documentElement.childNodes).forEach(node => {
                 if (node.nodeType === Node.TEXT_NODE && node.textContent.trim().length > 0) {
                     node.remove();
                 }
             });
-            // Чистим лишние узлы внутри <body>
             if (document.body) {
                 Array.from(document.body.childNodes).forEach(node => {
                     if (node.nodeType === Node.TEXT_NODE) {
