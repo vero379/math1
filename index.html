@@ -259,4 +259,1996 @@
             border-bottom: 2px solid var(--accent);
         }
 
-        .section-banner h
+        .section-banner h2 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .ticket-card {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            margin-bottom: 1.4rem;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            scroll-margin-top: 1.5rem;
+        }
+
+        .ticket-header {
+            padding: 1.15rem 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            user-select: none;
+            transition: background-color 0.15s;
+        }
+
+        .ticket-header:hover {
+            background-color: var(--accent-light);
+        }
+
+        .ticket-title-wrap {
+            display: flex;
+            align-items: baseline;
+            gap: 0.75rem;
+        }
+
+        .ticket-badge {
+            background-color: var(--accent);
+            color: #ffffff;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 0.2rem 0.6rem;
+            border-radius: 6px;
+            white-space: nowrap;
+        }
+
+        .ticket-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .chevron {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            transition: transform 0.25s ease;
+        }
+
+        .ticket-card.collapsed .chevron {
+            transform: rotate(-90deg);
+        }
+
+        .ticket-card.collapsed .ticket-body {
+            display: none;
+        }
+
+        .ticket-body {
+            padding: 1.35rem 1.6rem 1.6rem;
+            border-top: 1px solid var(--border);
+            overflow-wrap: break-word;
+        }
+
+        .ticket-body p {
+            margin-bottom: 0.85rem;
+        }
+
+        .ticket-body ul, .ticket-body ol {
+            margin: 0.5rem 0 1rem 1.5rem;
+        }
+
+        .ticket-body li {
+            margin-bottom: 0.5rem;
+        }
+
+        mjx-container {
+            max-width: 100% !important;
+            overflow-x: auto !important;
+            overflow-y: hidden !important;
+            padding: 2px 0;
+        }
+        mjx-container[display="true"] {
+            display: block !important;
+            margin: 0.75rem 0 !important;
+        }
+        .ticket-body, .proof-box, .formula-box, .example-box, .note-box {
+            max-width: 100%;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .formula-box {
+            background-color: var(--formula-bg);
+            border-left: 4px solid var(--accent);
+            padding: 0.9rem 1.15rem;
+            border-radius: 0 8px 8px 0;
+            margin: 0.9rem 0;
+            overflow-x: auto;
+        }
+
+        .math-line {
+            text-align: center;
+            margin: 0.65rem 0;
+            overflow-x: auto;
+        }
+
+        .proof-box {
+            background-color: var(--bg-primary);
+            border: 1px dashed var(--border);
+            border-radius: 8px;
+            padding: 1rem 1.15rem;
+            margin: 0.95rem 0;
+            overflow-x: auto;
+        }
+
+        .proof-title {
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 0.45rem;
+            display: block;
+        }
+
+        .example-box {
+            background-color: var(--example-bg);
+            border: 1px solid var(--example-border);
+            border-radius: 8px;
+            padding: 0.9rem 1.15rem;
+            margin: 0.95rem 0;
+            overflow-x: auto;
+        }
+
+        .example-title {
+            font-weight: 700;
+            color: var(--example-title);
+            margin-bottom: 0.4rem;
+            display: block;
+        }
+
+        .note-box {
+            background-color: var(--note-bg);
+            border: 1px solid var(--note-border);
+            border-radius: 8px;
+            padding: 0.85rem 1.1rem;
+            margin: 0.9rem 0;
+        }
+
+        .note-title {
+            font-weight: 700;
+            color: var(--note-title);
+            margin-bottom: 0.3rem;
+            display: block;
+        }
+
+        table.custom-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            font-size: 0.92rem;
+            display: block;
+            overflow-x: auto;
+        }
+
+        table.custom-table th, table.custom-table td {
+            border: 1px solid var(--border);
+            padding: 0.65rem 0.85rem;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        table.custom-table th {
+            background-color: var(--formula-bg);
+            font-weight: 700;
+        }
+
+        /* Блок YouTube */
+        .yt-box {
+            margin-top: 1.25rem;
+            padding: 0.85rem 1rem;
+            background-color: var(--yt-bg);
+            border: 1px solid var(--yt-border);
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .yt-label {
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--yt-red);
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .yt-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+
+        .yt-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.35rem 0.75rem;
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--yt-border);
+            border-radius: 6px;
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 500;
+            transition: all 0.15s;
+        }
+
+        .yt-link:hover {
+            border-color: var(--yt-red);
+            color: var(--yt-red);
+            transform: translateY(-1px);
+        }
+
+        /* Мобильная кнопка меню */
+        .mobile-toggle {
+            display: none;
+            position: fixed;
+            bottom: 1.25rem;
+            right: 1.25rem;
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 0.75rem 1.2rem;
+            font-weight: 700;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+            z-index: 200;
+            cursor: pointer;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        @media (max-width: 960px) {
+            .sidebar {
+                transform: translateX(-100%);
+            }
+            .sidebar.open {
+                transform: translateX(0);
+            }
+            .main-content {
+                margin-left: 0;
+                width: 100%;
+                padding: 1.25rem;
+            }
+            .mobile-toggle {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<button class="mobile-toggle" onclick="toggleSidebar()">☰ Билеты</button>
+
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <h2>Матан · 1 семестр</h2>
+        <p>Группа ПМ-2603 · 33 билета (полный конспект)</p>
+    </div>
+
+    <div class="nav-section">
+        <div class="nav-section-title">I. Множества и функции</div>
+        <ul class="nav-list">
+            <li><a href="#q1" onclick="closeSidebar()"><span class="nav-num">1.</span> Понятие множества и операции</a></li>
+            <li><a href="#q2" onclick="closeSidebar()"><span class="nav-num">2.</span> Понятие функции, инъекция/сюръекция/биекция</a></li>
+            <li><a href="#q3" onclick="closeSidebar()"><span class="nav-num">3.</span> Принцип математической индукции</a></li>
+            <li><a href="#q4" onclick="closeSidebar()"><span class="nav-num">4.</span> Вещественные числа и полнота</a></li>
+            <li><a href="#q5" onclick="closeSidebar()"><span class="nav-num">5.</span> Ограниченные множества, sup и inf</a></li>
+        </ul>
+    </div>
+
+    <div class="nav-section">
+        <div class="nav-section-title">II. Последовательности</div>
+        <ul class="nav-list">
+            <li><a href="#q6" onclick="closeSidebar()"><span class="nav-num">6.</span> Числовая последовательность</a></li>
+            <li><a href="#q7" onclick="closeSidebar()"><span class="nav-num">7.</span> Предел последовательности и свойства</a></li>
+            <li><a href="#q8" onclick="closeSidebar()"><span class="nav-num">8.</span> Арифметические свойства предела</a></li>
+            <li><a href="#q9" onclick="closeSidebar()"><span class="nav-num">9.</span> Предельный переход в неравенстве</a></li>
+            <li><a href="#q10" onclick="closeSidebar()"><span class="nav-num">10.</span> Теорема «о двух милиционерах»</a></li>
+            <li><a href="#q11" onclick="closeSidebar()"><span class="nav-num">11.</span> Фундаментальные и критерий Коши</a></li>
+            <li><a href="#q12" onclick="closeSidebar()"><span class="nav-num">12.</span> Подпоследовательности, Больцано-Вейерштрасс</a></li>
+            <li><a href="#q13" onclick="closeSidebar()"><span class="nav-num">13.</span> Монотонные последовательности</a></li>
+        </ul>
+    </div>
+
+    <div class="nav-section">
+        <div class="nav-section-title">III. Предел и непрерывность</div>
+        <ul class="nav-list">
+            <li><a href="#q14" onclick="closeSidebar()"><span class="nav-num">14.</span> Предел функции по Коши и по Гейне</a></li>
+            <li><a href="#q15" onclick="closeSidebar()"><span class="nav-num">15.</span> Односторонние и бесконечные пределы</a></li>
+            <li><a href="#q16" onclick="closeSidebar()"><span class="nav-num">16.</span> Первый замечательный предел</a></li>
+            <li><a href="#q17" onclick="closeSidebar()"><span class="nav-num">17.</span> Второй замечательный предел</a></li>
+            <li><a href="#q18" onclick="closeSidebar()"><span class="nav-num">18.</span> Непрерывность в точке и элем. функций</a></li>
+            <li><a href="#q19" onclick="closeSidebar()"><span class="nav-num">19.</span> Локальные свойства непрерывных</a></li>
+            <li><a href="#q20" onclick="closeSidebar()"><span class="nav-num">20.</span> Вейерштрасс, Больцано-Коши, Кантор</a></li>
+            <li><a href="#q21" onclick="closeSidebar()"><span class="nav-num">21.</span> Точки разрыва и их классификация</a></li>
+            <li><a href="#q22" onclick="closeSidebar()"><span class="nav-num">22.</span> Сравнение БМВ, O-символика</a></li>
+        </ul>
+    </div>
+
+    <div class="nav-section">
+        <div class="nav-section-title">IV. Производная и дифференциал</div>
+        <ul class="nav-list">
+            <li><a href="#q23" onclick="closeSidebar()"><span class="nav-num">23.</span> Определение производной</a></li>
+            <li><a href="#q24" onclick="closeSidebar()"><span class="nav-num">24.</span> Геометрический смысл производной</a></li>
+            <li><a href="#q25" onclick="closeSidebar()"><span class="nav-num">25.</span> Механический смысл производной</a></li>
+            <li><a href="#q26" onclick="closeSidebar()"><span class="nav-num">26.</span> Дифференцируемость и дифференциал</a></li>
+            <li><a href="#q27" onclick="closeSidebar()"><span class="nav-num">27.</span> Правила дифференцирования</a></li>
+            <li><a href="#q28" onclick="closeSidebar()"><span class="nav-num">28.</span> Односторонние производные</a></li>
+        </ul>
+    </div>
+
+    <div class="nav-section">
+        <div class="nav-section-title">V. Теоремы дифф. исчисления</div>
+        <ul class="nav-list">
+            <li><a href="#q29" onclick="closeSidebar()"><span class="nav-num">29.</span> Экстремум. Теорема Ферма</a></li>
+            <li><a href="#q30" onclick="closeSidebar()"><span class="nav-num">30.</span> Теорема Ролля</a></li>
+            <li><a href="#q31" onclick="closeSidebar()"><span class="nav-num">31.</span> Теорема Лагранжа</a></li>
+            <li><a href="#q32" onclick="closeSidebar()"><span class="nav-num">32.</span> Теорема Коши</a></li>
+            <li><a href="#q33" onclick="closeSidebar()"><span class="nav-num">33.</span> Правило Лопиталя</a></li>
+        </ul>
+    </div>
+</aside>
+
+<main class="main-content">
+    <div class="top-bar">
+        <div class="title-row">
+            <div>
+                <h1>Математический анализ (1 семестр)</h1>
+                <p class="subtitle">Подробные ответы на все 33 экзаменационных билета группы ПМ-2603 по материалам лекционного конспекта (стр. 1–66) с доказательствами, примерами и видеоразборами</p>
+            </div>
+            <div class="controls">
+                <button class="btn" onclick="toggleAll(false)">Развернуть все</button>
+                <button class="btn" onclick="toggleAll(true)">Свернуть все</button>
+                <button class="btn" onclick="toggleTheme()" id="themeBtn">🌙 Тёмная тема</button>
+            </div>
+        </div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Поиск по номеру билета, теореме, формуле или примеру (например: Коши, Бернулли, Лопиталь, разрыв)..." oninput="filterTickets()">
+        </div>
+    </div>
+
+    <!-- РАЗДЕЛ I -->
+    <div class="section-banner">
+        <h2>Раздел I. Множества, вещественные числа и функции</h2>
+    </div>
+
+    <!-- Вопрос 1 -->
+    <article class="ticket-card" id="q1">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 1</span>
+                <h3 class="ticket-title">Понятие множества, операции над ними (объединение, пересечение, разность, дополнение, декартово произведение)</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Множество</strong> — это совокупность элементов, объединённых по какому-либо общему признаку. Множества обозначаются заглавными латинскими буквами ($A, B, C, U, X$), а его элементы — строчными ($x, y, a, b$).</p>
+            <p>Если $x$ является элементом множества $X$, пишут $x \in X$ (принадлежит), в противном случае — $x \notin X$ (не принадлежит). Множество, не содержащее ни одного элемента, называется <strong>пустым</strong> и обозначается $\varnothing$.</p>
+            <ul>
+                <li><strong>Подмножество ($A \subset C$ или $A \subseteq C$):</strong> если любой элемент множества $A$ является одновременно элементом множества $C$, то $A$ называют подмножеством множества $C$. Пустое множество является подмножеством любого множества ($\varnothing \subset X$).</li>
+                <li><strong>Равенство множеств ($A = C$):</strong> если $A$ является подмножеством $C$ ($A \subseteq C$), а $C$ является подмножеством $A$ ($C \subseteq A$), то множества $A$ и $C$ совпадают (состоят из одних и тех же элементов).</li>
+                <li><strong>Универсальное множество ($U$):</strong> множество называется универсальным, если в рамках некоторой задачи (схемы) все рассматриваемые множества являются его подмножествами.</li>
+            </ul>
+
+            <p><strong>Основные операции над множествами (иллюстрируются диаграммами Эйлера — Венна):</strong></p>
+            <ul>
+                <li><strong>Объединением (суммой) $A \cup B$</strong> (или $A + B$) множеств $A$ и $B$ из $U$ называют множество $C$, состоящее из всех элементов обоих множеств $A$ и $B$ и не содержащее других элементов:
+                    <div class="math-line">$A \cup B = \{x \in U : x \in A \;\lor\; x \in B\}$ (элемент $x \in A$ или $x \in B$)</div>
+                </li>
+                <li><strong>Пересечением (произведением) $A \cap B$</strong> (или $AB$) множеств $A$ и $B$ из $U$ называют множество $C$, состоящее из всех элементов, общих для обоих множеств $A$ и $B$, и не содержащее других элементов:
+                    <div class="math-line">$A \cap B = \{x \in U : x \in A \;\land\; x \in B\}$ (элемент $x \in A$ и $x \in B$)</div>
+                </li>
+                <li><strong>Дополнением $\overline{A}$</strong> множества $A$ из $U$ называют множество, каждый элемент которого принадлежит $U$, но не содержится в $A$:
+                    <div class="math-line">$\overline{A} = U \setminus A = \{x \in U : x \notin A\}$, причём $A \cup \overline{A} = U$ и $A \cap \overline{A} = \varnothing$</div>
+                </li>
+                <li><strong>Разностью $A \setminus B$</strong> множеств $A$ и $B$ называют множество $C$, содержащее те и только те элементы множества $A$, которые не входят в $B$:
+                    <div class="math-line">$A \setminus B = \{x \in U : x \in A \;\land\; x \notin B\}$</div>
+                </li>
+                <li><strong>Декартовым (прямым) произведением $A \times B$</strong> множеств $A$ и $B$ называют множество всех упорядоченных пар $(a, b)$, где первый элемент взят из множества $A$, а второй — из множества $B$:
+                    <div class="math-line">$A \times B = \{(a, b) : a \in A, \, b \in B\}$ (в общем случае $A \times B \neq B \times A$)</div>
+                </li>
+            </ul>
+
+            <div class="example-box">
+                <span class="example-title">Пример из конспекта (стр. 2)</span>
+                Пусть $A = \{1, 3, 6, 8\}$ и $B = \{2, 4, 6, 8\}$. Тогда:
+                <ul>
+                    <li>Объединение: $A \cup B = \{1, 2, 3, 4, 6, 8\}$;</li>
+                    <li>Пересечение: $A \cap B = \{6, 8\}$;</li>
+                    <li>Разность: $A \setminus B = \{1, 3\}$, а $B \setminus A = \{2, 4\}$.</li>
+                </ul>
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразборы на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=oolOqpFGBwc" target="_blank" rel="noopener">Множества и операции над ними (Кафедра математики On-line)</a>
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=QkUyXu48YBI" target="_blank" rel="noopener">Декартово произведение (Константин Правдин, ИТМО)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 2 -->
+    <article class="ticket-card" id="q2">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 2</span>
+                <h3 class="ticket-title">Понятие функции (отображения). Классификация функций (сюръективные, инъективные, биективные)</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Определение функции (отображения):</strong> если каждому элементу $x$ множества $X$ ставится в соответствие вполне определённый (единственный) элемент $y$ множества $Y$, то говорят, что на множестве $X$ задана функция $y = f(x)$ (или отображение $f: X \to Y$).</p>
+            <ul>
+                <li>$x$ называется <strong>независимой переменной (аргументом)</strong>, а $y$ — <strong>зависимой переменной (значением функции)</strong>.</li>
+                <li>Множество $X$ называется <strong>областью определения</strong> функции ($D(f)$) — это те значения $x$, для которых выражение имеет смысл и значения $y$ конечны.</li>
+                <li>Множество всех принимаемых значений $E(f) = \{y \in Y : \exists x \in X, \, f(x) = y\} \subseteq Y$ называется <strong>областью (множеством) значений</strong> функции.</li>
+            </ul>
+
+            <p><strong>Классификация отображений $f: X \to Y$ по характеру соответствия:</strong></p>
+            <ul>
+                <li><strong>Инъективное отображение (инъекция, вложение):</strong> разным элементам области определения соответствуют разные образы, то есть для любых $x_1, x_2 \in X$ из $x_1 \neq x_2$ следует $f(x_1) \neq f(x_2)$ (эквивалентно: из $f(x_1) = f(x_2)$ следует $x_1 = x_2$). Каждое значение из $Y$ достигается не более одного раза.
+                    <br><em>Пример:</em> $f(x) = e^x$ на $\mathbb{R}$ инъективна; $f(x) = x^2$ на $\mathbb{R}$ не инъективна, так как $f(-2) = f(2) = 4$.</li>
+                <li><strong>Сюръективное отображение (сюръекция, отображение «на»):</strong> каждый элемент $y \in Y$ является образом хотя бы одного элемента $x \in X$, то есть область значений совпадает со всем множеством $Y$:
+                    <div class="math-line">$\forall y \in Y \; \exists x \in X : f(x) = y \iff E(f) = Y$</div>
+                    <em>Пример:</em> $f: \mathbb{R} \to \mathbb{R}$, $f(x) = x^3$ сюръективна; $f: \mathbb{R} \to \mathbb{R}$, $f(x) = x^2$ не сюръективна (отрицательные числа не достигаются).</li>
+                <li><strong>Биективное отображение (биекция, взаимно однозначное соответствие):</strong> отображение, которое одновременно является и инъективным, и сюръективным (каждому $y \in Y$ соответствует ровно один прообраз $x \in X$).</li>
+            </ul>
+
+            <div class="formula-box">
+                <strong>Связь с обратной функцией (стр. 10 конспекта):</strong> если для каждого $y \in Y$ существует единственное $x \in X$ такое, что $f(x) = y$ (то есть $f$ — биекция), то функция $\varphi(y) = x$, определённая на $Y$ со значениями в $X$, называется <strong>обратной функцией</strong> (обычно записывают $y = f^{-1}(x)$).
+                <br><strong>Теорема:</strong> любая строго монотонная на промежутке $X$ функция $y = f(x)$ является биекцией между $X$ и множеством своих значений $Y$, следовательно, имеет обратную функцию.
+            </div>
+
+            <p><strong>Дополнительная классификация функций из конспекта (стр. 9–11):</strong></p>
+            <ul>
+                <li><strong>По способу задания:</strong> <em>явные</em> ($y = x^2 + x + 1$, разрешены относительно $y$), <em>неявные</em> ($F(x, y) = 0$, например $x^2 + y^2 - 4 = 0$) и <em>параметрические</em> ($x = x(t), \, y = y(t)$).</li>
+                <li><strong>Сложная функция (композиция, суперпозиция):</strong> $y = f(\varphi(x))$, где $u = \varphi(x)$ — промежуточный аргумент.</li>
+                <li><strong>Элементарные функции:</strong> построенные из основных элементарных (степенной, показательной, логарифмической, тригонометрических и обратных тригонометрических) с помощью конечного числа арифметических действий и суперпозиций. Делятся на <em>алгебраические</em> (многочлены, дробно-рациональные, иррациональные) и <em>трансцендентные</em> (все остальные, например $y = \sin x$, $y = e^x$).</li>
+            </ul>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=lskdZ8tKPQg" target="_blank" rel="noopener">Инъекция, сюръекция, биекция (Роман Попков, ИТМО)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 3 -->
+    <article class="ticket-card" id="q3">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 3</span>
+                <h3 class="ticket-title">Принцип математической индукции</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Принцип математической индукции</strong> основан на аксиоме индукции натуральных чисел: если некоторое множество натуральных чисел $M \subseteq \mathbb{N}$ содержит единицу ($1 \in M$) и вместе с каждым числом $k \in M$ содержит следующее за ним число $k + 1 \in M$, то $M$ совпадает со всем множеством натуральных чисел ($M = \mathbb{N}$).</p>
+
+            <p><strong>Метод математической индукции</strong> применяется для доказательства утверждений $P(n)$, зависящих от натурального параметра $n \in \mathbb{N}$ (или для всех целых $n \ge n_0$). Доказательство состоит из двух обязательных шагов (стр. 6 конспекта):</p>
+            <ol>
+                <li><strong>База индукции:</strong> проверяется истинность утверждения $P(1)$ для начального значения $n = 1$ (или $n = n_0$).</li>
+                <li><strong>Шаг индукции (индукционный переход):</strong> предполагается, что утверждение $P(k)$ верно для некоторого произвольного натурального $n = k$ (<em>предположение индукции</em>), и на основе этого доказывается, что из истинности $P(k)$ следует истинность $P(k+1)$ для следующего значения $n = k + 1$.</li>
+            </ol>
+            <p>Если оба шага выполнены, то утверждение $P(n)$ считается доказанным для всех натуральных чисел $n \ge 1$.</p>
+
+            <div class="proof-box">
+                <span class="proof-title">Применение в конспекте: доказательство неравенства Бернулли (стр. 6–7)</span>
+                <strong>Теорема:</strong> пусть $x_1, x_2, \dots, x_n$ — вещественные числа одного и того же знака, большие или равные $-1$ ($x_i \ge -1, \; i = \overline{1,n}$). Тогда справедливо неравенство:
+                $$(1 + x_1)(1 + x_2)\dots(1 + x_n) \ge 1 + x_1 + x_2 + \dots + x_n$$
+                <strong>Доказательство по индукции:</strong>
+                <br>1. <em>База ($n = 1$):</em> слева $1 + x_1$, справа $1 + x_1$ — равенство выполняется.
+                <br>2. <em>Шаг индукции:</em> пусть неравенство верно при $n = k$: $(1 + x_1)\dots(1 + x_k) \ge 1 + x_1 + \dots + x_k$. Умножим обе части на неотрицательное число $(1 + x_{k+1}) \ge 0$:
+                $$(1 + x_1)\dots(1 + x_k)(1 + x_{k+1}) \ge (1 + x_1 + \dots + x_k)(1 + x_{k+1}) = 1 + x_1 + \dots + x_k + x_{k+1} + \sum_{j=1}^{k} x_j x_{k+1}$$
+                Так как все числа $x_j$ имеют один знак, каждое произведение $x_j x_{k+1} \ge 0$, поэтому вся сумма $\sum_{j=1}^k x_j x_{k+1} \ge 0$. Отбрасывая её, получаем $(1 + x_1)\dots(1 + x_{k+1}) \ge 1 + x_1 + \dots + x_{k+1}$. Теорема доказана.
+                <br><em>Следствие:</em> при $x_1 = \dots = x_n = x \ge -1$ получаем классическое неравенство $(1 + x)^n \ge 1 + nx$.
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=0N3vJgLEe_o" target="_blank" rel="noopener">Метод математической индукции и его применения (Zhestkov University)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 4 -->
+    <article class="ticket-card" id="q4">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 4</span>
+                <h3 class="ticket-title">Вещественные числа. Аксиоматика множества вещественных чисел. Свойство полноты</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Вещественные (действительные) числа $\mathbb{R}$</strong> — это множество всех рациональных ($\mathbb{Q}$) и иррациональных ($\mathbb{I}$) чисел ($\mathbb{R} = \mathbb{Q} \cup \mathbb{I}$). Имеет место цепочка вложений числовых множеств: $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$. Геометрически множество $\mathbb{R}$ взаимно однозначно изображается точками числовой прямой (стр. 1–2 конспекта).</p>
+
+            <p><strong>Аксиоматика множества вещественных чисел:</strong> множество $\mathbb{R}$ определяется аксиоматически как <em>непрерывное (полное) упорядоченное поле</em>, то есть множество элементов, для которых определены операции сложения ($+$), умножения ($\cdot$) и отношение порядка ($\le$), удовлетворяющие пяти группам аксиом:</p>
+            <ol>
+                <li><strong>Аксиомы сложения:</strong>
+                    <ul>
+                        <li>коммутативность: $a + b = b + a$;</li>
+                        <li>ассоциативность: $(a + b) + c = a + (b + c)$;</li>
+                        <li>существование нуля: $\exists 0 \in \mathbb{R} \; \forall a \in \mathbb{R} : a + 0 = a$;</li>
+                        <li>существование противоположного элемента: $\forall a \in \mathbb{R} \; \exists (-a) \in \mathbb{R} : a + (-a) = 0$.</li>
+                    </ul>
+                </li>
+                <li><strong>Аксиомы умножения:</strong>
+                    <ul>
+                        <li>коммутативность: $a \cdot b = b \cdot a$;</li>
+                        <li>ассоциативность: $(a \cdot b) \cdot c = a \cdot (b \cdot c)$;</li>
+                        <li>существование единицы: $\exists 1 \in \mathbb{R} \; (1 \neq 0) \; \forall a \in \mathbb{R} : a \cdot 1 = a$;</li>
+                        <li>существование обратного элемента: $\forall a \neq 0 \; \exists a^{-1} \in \mathbb{R} : a \cdot a^{-1} = 1$.</li>
+                    </ul>
+                </li>
+                <li><strong>Аксиома связи сложения и умножения (дистрибутивность):</strong> $(a + b) \cdot c = a \cdot c + b \cdot c$.</li>
+                <li><strong>Аксиомы порядка:</strong> рефлексивность ($a \le a$), антисимметричность (из $a \le b$ и $b \le a$ следует $a = b$), транзитивность (из $a \le b$ и $b \le c$ следует $a \le c$), линейность (для любых $a, b$ либо $a \le b$, либо $b \le a$), а также согласованность порядка со сложением ($a \le b \implies a + c \le b + c$) и умножением ($a \le b, \, c \ge 0 \implies ac \le bc$).</li>
+                <li><strong>Аксиома полноты (непрерывности Дедекинда).</strong></li>
+            </ol>
+
+            <div class="formula-box">
+                <strong>Свойство полноты множества $\mathbb{R}$:</strong> если $A$ и $B$ — два непустых подмножества $\mathbb{R}$ таких, что для любых $a \in A$ и $b \in B$ выполняется неравенство $a \le b$ (множество $A$ лежит левее множества $B$), то существует хотя бы одно вещественное число $c \in \mathbb{R}$, разделяющее эти множества:
+                $$\forall a \in A, \; \forall b \in B : a \le c \le b$$
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">Эквивалентная форма полноты: Лемма о вложенных отрезках (стр. 4–6 конспекта)</span>
+                Последовательность отрезков $I_n = [a_n, b_n]$ называется <strong>вложенной</strong>, если $I_{n+1} \subseteq I_n$ при всех $n \in \mathbb{N}$ (то есть $a_1 \le a_2 \le \dots \le a_n \le \dots \le b_n \le \dots \le b_2 \le b_1$). Если при этом длины отрезков стремятся к нулю ($|I_n| = b_n - a_n \to 0$), последовательность называется <strong>стягивающейся</strong>.
+                <br><strong>Теорема:</strong> 1) Всякая последовательность вложенных отрезков имеет общую точку. 2) Если последовательность является стягивающейся, то эта общая точка единственна.
+                <br><strong>Доказательство:</strong>
+                <br>1. Множество левых концов $A = \{a_n\}$ и правых концов $B = \{b_m\}$ удовлетворяют условию $a_n \le b_m$ для любых $n, m \in \mathbb{N}$ (иначе отрезки не пересекались бы). По аксиоме полноты существует разделяющее число $c \in \mathbb{R}$: $a_n \le c \le b_n$ для всех $n$, то есть $c \in I_n$ для всех $n$.
+                <br>2. Допустим, есть две общие точки $c' > c$. Тогда оба числа лежат в каждом отрезке $[a_n, b_n]$, значит длина каждого отрезка $b_n - a_n \ge c' - c > 0$, что противоречит условию стягивания ($b_n - a_n \to 0$). Следовательно, общая точка $c$ единственна.
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразборы на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=6hwENpQqKP0" target="_blank" rel="noopener">Введение в матан. Множество действительных чисел (Борис Трушин)</a>
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=s_ad5zJJSiY" target="_blank" rel="noopener">Аксиома полноты (Алексей Савватеев и Александр Тонис)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 5 -->
+    <article class="ticket-card" id="q5">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 5</span>
+                <h3 class="ticket-title">Ограниченные сверху (снизу) числовые множества. Точная верхняя (нижняя) грань</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Ограниченные множества (стр. 4 конспекта):</strong></p>
+            <ul>
+                <li>Числовое множество $X \subset \mathbb{R}$ называется <strong>ограниченным сверху</strong>, если существует такое число $c \in \mathbb{R}$, что для любого $x \in X$ выполнено неравенство $x \le c$. Число $c$ называется <strong>верхней гранью</strong> множества $X$ (верхних граней бесконечно много: любое число большее $c$ также является верхней гранью).</li>
+                <li>Числовое множество $X \subset \mathbb{R}$ называется <strong>ограниченным снизу</strong>, если существует такое число $c \in \mathbb{R}$, что для любого $x \in X$ выполнено неравенство $x \ge c$. Число $c$ называется <strong>нижней гранью</strong> множества $X$.</li>
+                <li>Множество $X$, ограниченное и сверху, и снизу, называется <strong>ограниченным</strong>: $\exists M > 0 \; \forall x \in X : |x| \le M$.</li>
+            </ul>
+
+            <p><strong>Точные грани числового множества:</strong></p>
+            <ul>
+                <li><strong>Точная верхняя грань ($\sup X$ — супремум):</strong> наименьшая из всех верхних граней ограниченного сверху множества $X$. Число $M = \sup X$ однозначно характеризуется двумя условиями:
+                    <div class="math-line">$1) \; \forall x \in X : x \le M \quad \text{(свойство верхней грани)};$</div>
+                    <div class="math-line">$2) \; \forall \varepsilon > 0 \; \exists x_\varepsilon \in X : x_\varepsilon > M - \varepsilon \quad \text{(свойство наименьшей из верхних граней)}.$</div>
+                </li>
+                <li><strong>Точная нижняя грань ($\inf X$ — инфимум):</strong> наибольшая из всех нижних граней ограниченного снизу множества $X$. Число $m = \inf X$ характеризуется двумя условиями:
+                    <div class="math-line">$1) \; \forall x \in X : x \ge m \quad \text{(свойство нижней грани)};$</div>
+                    <div class="math-line">$2) \; \forall \varepsilon > 0 \; \exists x_\varepsilon \in X : x_\varepsilon < m + \varepsilon \quad \text{(свойство наибольшей из нижних граней)}.$</div>
+                </li>
+            </ul>
+
+            <div class="formula-box">
+                <strong>Теорема (принцип точной грани):</strong> всякое непустое ограниченное сверху (снизу) подмножество $X \subset \mathbb{R}$ имеет единственную точную верхнюю (нижнюю) грань.
+                <br><em>Замечание:</em> $\sup X$ и $\inf X$ могут как принадлежать множеству $X$ (тогда они совпадают с $\max X$ и $\min X$, например для отрезка $[a, b]$), так и не принадлежать ему (например, для интервала $(0, 1)$ имеем $\inf(0,1) = 0 \notin (0,1)$, $\sup(0,1) = 1 \notin (0,1)$). Для неограниченного сверху множества полагают $\sup X = +\infty$, снизу — $\inf X = -\infty$.
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=JlL-Tno5zvA" target="_blank" rel="noopener">Ограниченные множества. Супремум и инфимум (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- РАЗДЕЛ II -->
+    <div class="section-banner">
+        <h2>Раздел II. Теория числовых последовательностей</h2>
+    </div>
+
+    <!-- Вопрос 6 -->
+    <article class="ticket-card" id="q6">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 6</span>
+                <h3 class="ticket-title">Числовая последовательность, ограниченные и неограниченные последовательности</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Определение (стр. 11–12 конспекта):</strong> <strong>числовой последовательностью</strong> называется функция $f: \mathbb{N} \to \mathbb{R}$, заданная на множестве натуральных чисел. Значение функции $x_n = f(n)$ называется <strong>$n$-м членом последовательности</strong>, а саму последовательность обозначают $\{x_n\}_{n=1}^\infty$, $\{x_n\}$ или $(x_n)$.</p>
+            <p>Способы задания: аналитический ($x_n = \frac{1}{n}$), рекуррентный ($x_{n+1} = x_n + x_{n-1}$ — числа Фибоначчи), словесный.</p>
+
+            <p><strong>Ограниченность последовательностей:</strong></p>
+            <ul>
+                <li>Последовательность $\{x_n\}$ называется <strong>ограниченной сверху</strong>, если существует такое число $M \in \mathbb{R}$, что для всех $n \in \mathbb{N}$ выполняется $x_n \le M$.</li>
+                <li>Последовательность $\{x_n\}$ называется <strong>ограниченной снизу</strong>, если существует такое число $m \in \mathbb{R}$, что для всех $n \in \mathbb{N}$ выполняется $x_n \ge m$.</li>
+                <li>Последовательность $\{x_n\}$ называется <strong>ограниченной</strong>, если она ограничена и сверху, и снизу: $m \le x_n \le M$ для всех $n \in \mathbb{N}$, что равносильно условию:
+                    <div class="math-line">$\exists M > 0 \; \forall n \in \mathbb{N} : |x_n| \le M \iff -M \le x_n \le M$</div>
+                </li>
+                <li>Последовательность $\{x_n\}$ называется <strong>неограниченной</strong> (отрицание кванторов ограниченности), если для любого сколь угодно большого числа $M > 0$ найдётся хотя бы один её член с номером $n \in \mathbb{N}$ такой, что $|x_n| > M$:
+                    <div class="math-line">$\forall M > 0 \; \exists n \in \mathbb{N} : |x_n| > M$</div>
+                </li>
+            </ul>
+
+            <div class="example-box">
+                <span class="example-title">Примеры</span>
+                <ul>
+                    <li>$x_n = \frac{(-1)^n}{n}$ — ограничена ($|x_n| \le 1$);</li>
+                    <li>$x_n = n$ — ограничена снизу ($x_n \ge 1$), но не ограничена сверху (значит, неограничена);</li>
+                    <li>$x_n = (-1)^n \cdot n$ — не ограничена ни сверху, ни снизу.</li>
+                </ul>
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=q8XtKMiBISc" target="_blank" rel="noopener">Как понять предел последовательности за 10 минут (Riemann)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 7 -->
+    <article class="ticket-card" id="q7">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 7</span>
+                <h3 class="ticket-title">Предел последовательности. Свойства сходящихся последовательностей: единственность и ограниченность</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Определение предела последовательности (стр. 12 конспекта):</strong> число $a \in \mathbb{R}$ называется пределом числовой последовательности $\{x_n\}$ ($\lim\limits_{n\to\infty} x_n = a$), если для любого сколь угодно малого числа $\varepsilon > 0$ существует такой номер $N = N(\varepsilon) \in \mathbb{N}$, что для всех членов последовательности с номерами $n > N$ выполняется неравенство $|x_n - a| < \varepsilon$:
+                $$\lim_{n\to\infty} x_n = a \iff \forall \varepsilon > 0 \; \exists N(\varepsilon) \in \mathbb{N} : \forall n > N \implies |x_n - a| < \varepsilon$$
+            </div>
+            <p>Последовательность, имеющая конечный предел, называется <strong>сходящейся</strong>, в противном случае — <strong>расходящейся</strong> (например, колеблющаяся последовательность $0, 1, 0, 1, 0, 1, \dots$ предела не имеет).</p>
+            <p><strong>Геометрический смысл (стр. 13 конспекта):</strong> в любую $\varepsilon$-окрестность $(a - \varepsilon, a + \varepsilon)$ точки $a$ начиная с некоторого номера $N$ попадают все члены последовательности; вне этой окрестности может находиться лишь конечное число её членов.</p>
+
+            <div class="example-box">
+                <span class="example-title">Пример из конспекта (стр. 12–13): доказать по определению, что $\lim\limits_{n\to\infty} \frac{1}{n} = 0$</span>
+                Зададим произвольное $\varepsilon > 0$. Решим неравенство $\left|\frac{1}{n} - 0\right| < \varepsilon \iff \frac{1}{n} < \varepsilon \iff n > \frac{1}{\varepsilon}$.
+                В качестве $N(\varepsilon)$ достаточно взять целую часть $N = \left[\frac{1}{\varepsilon}\right]$. Например, при $\varepsilon = 0.01$ получаем $N = 100$: для всех $n > 100$ выполнено $\frac{1}{n} < 0.01$.
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">Свойство 1. Единственность предела (стр. 18 конспекта)</span>
+                <strong>Теорема:</strong> сходящаяся последовательность не может иметь более одного предела.
+                <br><strong>Доказательство:</strong> предположим противное: пусть последовательность $\{x_n\}$ имеет два различных предела $A \neq B$. По теореме о связи предела и бесконечно малой величины (БМВ) можно записать:
+                $$x_n = A + \alpha_n, \qquad x_n = B + \beta_n$$
+                где $\alpha_n \to 0$ и $\beta_n \to 0$ при $n \to \infty$. Вычитая одно равенство из другого, получим $A + \alpha_n = B + \beta_n \implies A - B = \beta_n - \alpha_n$.
+                Справа стоит разность двух БМВ, которая сама является БМВ (стремится к $0$), а слева — отличная от нуля константа $A - B \neq 0$. Противоречие, следовательно $A = B$.
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">Свойство 2. Ограниченность сходящейся последовательности</span>
+                <strong>Теорема:</strong> всякая сходящаяся последовательность ограничена (обратное неверно: например, $x_n = (-1)^n$ ограничена, но расходится).
+                <br><strong>Доказательство:</strong> пусть $\lim\limits_{n\to\infty} x_n = a$. Возьмём в определении предела $\varepsilon = 1$. Тогда найдётся номер $N$ такой, что для всех $n > N$ выполняется $|x_n - a| < 1$. По неравенству треугольника для модуля:
+                $$|x_n| = |(x_n - a) + a| \le |x_n - a| + |a| < 1 + |a| \quad \text{при всех } n > N$$
+                Первые $N$ членов последовательности образуют конечный набор чисел $|x_1|, |x_2|, \dots, |x_N|$. Положим $M = \max\{|x_1|, |x_2|, \dots, |x_N|, \, |a| + 1\}$. Тогда $|x_n| \le M$ для всех $n \in \mathbb{N}$, то есть последовательность ограничена.
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=ZmwdHAhVsPM" target="_blank" rel="noopener">Предел последовательности (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 8 -->
+    <article class="ticket-card" id="q8">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 8</span>
+                <h3 class="ticket-title">Арифметические свойства предела последовательности (сумма, произведение, частное)</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p>Пусть даны две сходящиеся последовательности $\lim\limits_{n\to\infty} x_n = A$ и $\lim\limits_{n\to\infty} y_n = B$. По теореме о связи предела и бесконечно малой величины (БМВ, стр. 14 и 18–19 конспекта) каждую сходящуюся последовательность можно представить в виде суммы её предела и БМВ:</p>
+            <div class="math-line">$x_n = A + \alpha_n, \qquad y_n = B + \beta_n, \quad \text{где } \lim\limits_{n\to\infty} \alpha_n = 0, \; \lim\limits_{n\to\infty} \beta_n = 0$</div>
+
+            <div class="proof-box">
+                <span class="proof-title">1. Предел алгебраической суммы (разности)</span>
+                <strong>Теорема:</strong> $\lim\limits_{n\to\infty} (x_n \pm y_n) = A \pm B$.
+                <br><strong>Доказательство:</strong> сложим (или вычтем) почленно представления $x_n$ и $y_n$:
+                $$x_n \pm y_n = (A + \alpha_n) \pm (B + \beta_n) = (A \pm B) + (\alpha_n \pm \beta_n)$$
+                По свойству БМВ алгебраическая сумма двух БМВ $\gamma_n = \alpha_n \pm \beta_n$ является БМВ ($\gamma_n \to 0$). По обратной теореме о связи предела и БМВ число $A \pm B$ является пределом последовательности $\{x_n \pm y_n\}$.
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">2. Предел произведения</span>
+                <strong>Теорема:</strong> $\lim\limits_{n\to\infty} (x_n \cdot y_n) = A \cdot B$. В частности, постоянный множитель можно выносить за знак предела: $\lim\limits_{n\to\infty} (C \cdot x_n) = C \cdot A$.
+                <br><strong>Доказательство:</strong> перемножим почленно $x_n$ и $y_n$:
+                $$x_n \cdot y_n = (A + \alpha_n)(B + \beta_n) = AB + \underbrace{A\beta_n + B\alpha_n + \alpha_n\beta_n}_{\delta_n}$$
+                Так как константа и БМВ ограничены, по свойствам БМВ каждое из слагаемых $A\beta_n$, $B\alpha_n$ и $\alpha_n\beta_n$ является БМВ, а значит и их сумма $\delta_n$ — БМВ. Следовательно, $\lim\limits_{n\to\infty} (x_n \cdot y_n) = AB$.
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">3. Предел частного</span>
+                <strong>Теорема:</strong> если $B \neq 0$ (и $y_n \neq 0$ начиная с некоторого номера), то $\lim\limits_{n\to\infty} \frac{x_n}{y_n} = \frac{A}{B}$.
+                <br><strong>Доказательство:</strong> составим разность между дробью $\frac{x_n}{y_n}$ и числом $\frac{A}{B}$:
+                $$\frac{x_n}{y_n} - \frac{A}{B} = \frac{A + \alpha_n}{B + \beta_n} - \frac{A}{B} = \frac{AB + B\alpha_n - AB - A\beta_n}{B(B + \beta_n)} = \frac{B\alpha_n - A\beta_n}{B \cdot y_n}$$
+                Числитель $B\alpha_n - A\beta_n$ является БМВ, а знаменатель $B \cdot y_n$ имеет ненулевой предел $B^2 \neq 0$ (и отделён от нуля: $|y_n| > \frac{|B|}{2}$ при больших $n$). По свойству частного от деления БМВ на величину с ненулевым пределом вся дробь является БМВ, откуда $\lim\limits_{n\to\infty} \frac{x_n}{y_n} = \frac{A}{B}$.
+            </div>
+
+            <div class="note-box">
+                <span class="note-title">Важное замечание из конспекта (стр. 20)</span>
+                Из существования предела суммы, произведения или частного двух последовательностей <strong>не следует</strong>, что существуют пределы каждой из них по отдельности (например, $x_n = (-1)^n$ и $y_n = (-1)^{n+1}$ расходятся, но $x_n + y_n = 0 \to 0$).
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=oZ3bsrWIlho" target="_blank" rel="noopener">Предел последовательности. Свойства (Школково)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 9 -->
+    <article class="ticket-card" id="q9">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 9</span>
+                <h3 class="ticket-title">Теорема о предельном переходе в неравенстве</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Формулировка теоремы (стр. 19 конспекта):</strong> если последовательности $\{x_n\}$ и $\{y_n\}$ сходятся соответственно к конечным пределам $A$ и $B$ ($\lim\limits_{n\to\infty} x_n = A, \; \lim\limits_{n\to\infty} y_n = B$) и начиная с некоторого номера $N$ выполняется неравенство $x_n \le y_n$ (или строгое неравенство $x_n < y_n$), то в пределе сохраняется <strong>нестрогое</strong> неравенство:
+                $$A \le B$$
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">Доказательство (стр. 19 конспекта)</span>
+                Представим сходящиеся последовательности через их пределы и бесконечно малые величины:
+                $$x_n = A + \alpha_n, \qquad y_n = B + \beta_n \quad (\alpha_n \to 0, \; \beta_n \to 0)$$
+                По условию при $n > N$ выполнено $x_n \le y_n$, то есть:
+                $$A + \alpha_n \le B + \beta_n \implies A - B \le \beta_n - \alpha_n$$
+                Предположим противное: пусть $A > B$, тогда число $\varepsilon = A - B > 0$. Так как разность двух БМВ $\gamma_n = \beta_n - \alpha_n \to 0$ при $n \to \infty$, по определению предела найдётся номер $N_1 > N$, начиная с которого $|\beta_n - \alpha_n| < \varepsilon = A - B$, и тем более $\beta_n - \alpha_n < A - B$.
+                Это противоречит неравенству $A - B \le \beta_n - \alpha_n$. Следовательно, предположение неверно, и $A \le B$.
+            </div>
+
+            <div class="note-box">
+                <span class="note-title">Почему строгое неравенство в пределе становится нестрогим?</span>
+                Если $x_n < y_n$ для всех $n$, пределы могут совпасть ($A = B$). Например, $x_n = 0$ и $y_n = \frac{1}{n}$: при каждом $n \in \mathbb{N}$ строго выполняется $0 < \frac{1}{n}$, но оба предела равны нулю ($0 \le 0$).
+                <br><strong>Следствие:</strong> если все члены сходящейся последовательности $\{x_n\}$ удовлетворяют неравенству $m \le x_n \le M$, то и её предел $A$ лежит на том же отрезке: $m \le A \le M$.
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=Wmay_T7Xb6E" target="_blank" rel="noopener">Предельный переход в неравенствах (N Eliseeva)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 10 -->
+    <article class="ticket-card" id="q10">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 10</span>
+                <h3 class="ticket-title">Теорема о сжатой последовательности («о двух милиционерах»)</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Формулировка теоремы (стр. 20 конспекта):</strong> если последовательности $\{\varphi_n\}$ и $\{\psi_n\}$ имеют один и тот же конечный предел $A$ ($\lim\limits_{n\to\infty} \varphi_n = \lim\limits_{n\to\infty} \psi_n = A$), а члены последовательности $\{f_n\}$ начиная с некоторого номера $N_0$ заключены между ними:
+                $$\varphi_n \le f_n \le \psi_n$$
+                то последовательность $\{f_n\}$ также сходится и имеет тот же предел: $\lim\limits_{n\to\infty} f_n = A$.
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">Доказательство через $\varepsilon - N$ определение</span>
+                Зададим произвольное $\varepsilon > 0$.
+                <br>1. Так как $\lim\limits_{n\to\infty} \varphi_n = A$, найдётся номер $N_1$ такой, что при всех $n > N_1$ выполнено $|\varphi_n - A| < \varepsilon$, откуда $A - \varepsilon < \varphi_n$.
+                <br>2. Так как $\lim\limits_{n\to\infty} \psi_n = A$, найдётся номер $N_2$ такой, что при всех $n > N_2$ выполнено $|\psi_n - A| < \varepsilon$, откуда $\psi_n < A + \varepsilon$.
+                <br>3. Выберем $N = \max\{N_0, N_1, N_2\}$. Тогда для всех $n > N$ одновременно выполняются все неравенства:
+                $$A - \varepsilon < \varphi_n \le f_n \le \psi_n < A + \varepsilon \implies A - \varepsilon < f_n < A + \varepsilon \iff |f_n - A| < \varepsilon$$
+                По определению предела это означает, что $\lim\limits_{n\to\infty} f_n = A$. Теорема доказана.
+            </div>
+
+            <div class="example-box">
+                <span class="example-title">Классический пример применения</span>
+                Найти $\lim\limits_{n\to\infty} \frac{\sin n}{n}$. Так как $-1 \le \sin n \le 1$, при $n \ge 1$ имеем $-\frac{1}{n} \le \frac{\sin n}{n} \le \frac{1}{n}$. Обе крайние последовательности стремятся к $0$, следовательно, $\lim\limits_{n\to\infty} \frac{\sin n}{n} = 0$.
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=WTjfi-eqL7E" target="_blank" rel="noopener">Свойства пределов, связанные с неравенствами (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 11 -->
+    <article class="ticket-card" id="q11">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 11</span>
+                <h3 class="ticket-title">Фундаментальные последовательности. Критерий сходимости Коши</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Определение фундаментальной последовательности:</strong> числовая последовательность $\{x_n\}$ называется фундаментальной (последовательностью Коши), если для любого $\varepsilon > 0$ существует такой номер $N = N(\varepsilon) \in \mathbb{N}$, что для любых двух номеров $n > N$ и $m > N$ выполняется неравенство:
+                $$|x_n - x_m| < \varepsilon \quad \text{(или } \forall n > N, \; \forall p \in \mathbb{N} : |x_{n+p} - x_n| < \varepsilon \text{)}$$
+            </div>
+            <p>Геометрически это означает, что начиная с некоторого номера $N$ расстояние между <em>любыми</em> двумя членами последовательности становится меньше сколь угодно малого $\varepsilon$ (члены последовательности неограниченно сближаются друг с другом).</p>
+
+            <div class="proof-box">
+                <span class="proof-title">Критерий сходимости Коши (необходимость и достаточность)</span>
+                <strong>Теорема:</strong> для того чтобы числовая последовательность $\{x_n\}$ сходилась к конечному пределу, необходимо и достаточно, чтобы она была фундаментальной.
+                <br><strong>Доказательство:</strong>
+                <br>1. <em>Необходимость ($\implies$):</em> пусть $\lim\limits_{n\to\infty} x_n = a$. Для любого $\varepsilon > 0$ возьмём $\frac{\varepsilon}{2} > 0$. Найдётся номер $N$ такой, что при всех $n > N$ выполнено $|x_n - a| < \frac{\varepsilon}{2}$. Тогда для любых $n > N$ и $m > N$:
+                $$|x_n - x_m| = |(x_n - a) + (a - x_m)| \le |x_n - a| + |x_m - a| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon$$
+                Значит, $\{x_n\}$ фундаментальна.
+                <br>2. <em>Достаточность ($\Longleftarrow$):</em>
+                <ul>
+                    <li>Сначала покажем, что фундаментальная последовательность ограничена: взяв $\varepsilon = 1$, получим $|x_n - x_{N+1}| < 1$ при $n > N$, откуда $|x_n| < |x_{N+1}| + 1$, а с учётом первых $N$ членов $\{x_n\}$ ограничена.</li>
+                    <li>По теореме Больцано — Вейерштрасса из ограниченной последовательности $\{x_n\}$ можно выделить сходящуюся подпоследовательность $\{x_{n_k}\} \to a$.</li>
+                    <li>Докажем, что к этому же числу $a$ сходится и вся последовательность $\{x_n\}$: для любого $\varepsilon > 0$ выберем $N_1$ из условия фундаментальности ($|x_n - x_m| < \frac{\varepsilon}{2}$ при $n, m > N_1$) и $K$ из сходимости подпоследовательности ($|x_{n_k} - a| < \frac{\varepsilon}{2}$ при $k > K$). Возьмём $k > K$ настолько большим, чтобы $n_k > N_1$. Тогда для любого $n > N_1$:
+                    $$|x_n - a| \le |x_n - x_{n_k}| + |x_{n_k} - a| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon$$</li>
+                </ul>
+            </div>
+
+            <p><strong>Значение критерия:</strong> он позволяет доказывать сходимость или расходимость последовательности «внутренним» образом, без предварительного угадывания значения её предела (например, так доказывается расходимость гармонического ряда $x_n = 1 + \frac{1}{2} + \dots + \frac{1}{n}$, так как $|x_{2n} - x_n| > n \cdot \frac{1}{2n} = \frac{1}{2}$).</p>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=m7i30nUCyQk" target="_blank" rel="noopener">Критерий Коши сходимости числовых последовательностей (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 12 -->
+    <article class="ticket-card" id="q12">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 12</span>
+                <h3 class="ticket-title">Подпоследовательности. Частичный предел. Теорема Больцано — Вейерштрасса</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Основные определения:</strong></p>
+            <ul>
+                <li>Пусть дана числовая последовательность $\{x_n\}$ и строго возрастающая последовательность натуральных индексов $n_1 < n_2 < \dots < n_k < \dots$ ($n_k \in \mathbb{N}$, причём $n_k \ge k$). Тогда последовательность $\{x_{n_k}\}_{k=1}^\infty = \{x_{n_1}, x_{n_2}, \dots, x_{n_k}, \dots\}$ называется <strong>подпоследовательностью</strong> исходной последовательности $\{x_n\}$.</li>
+                <li>Число $a$ (или символ $\pm\infty$) называется <strong>частичным пределом</strong> последовательности $\{x_n\}$, если существует её подпоследовательность $\{x_{n_k}\}$, сходящаяся к $a$ ($\lim\limits_{k\to\infty} x_{n_k} = a$).</li>
+                <li><em>Свойство:</em> если сама последовательность $\{x_n\}$ сходится к $a$, то и любая её подпоследовательность $\{x_{n_k}\}$ сходится к тому же пределу $a$. Если же две подпоследовательности имеют разные пределы (как у $x_n = (-1)^n$: $x_{2k} = 1 \to 1$, $x_{2k-1} = -1 \to -1$), то исходная последовательность предела не имеет.</li>
+            </ul>
+
+            <div class="proof-box">
+                <span class="proof-title">Теорема Больцано — Вейерштрасса (с доказательством методом деления пополам)</span>
+                <strong>Формулировка:</strong> из всякой ограниченной числовой последовательности можно выделить сходящуюся подпоследовательность.
+                <br><strong>Доказательство:</strong>
+                <br>1. Так как последовательность $\{x_n\}$ ограничена, существуют числа $a_1$ и $b_1$ такие, что все члены последовательности принадлежат отрезку $I_1 = [a_1, b_1]$: $a_1 \le x_n \le b_1$ для всех $n \in \mathbb{N}$. Выберем первый элемент подпоследовательности $x_{n_1} = x_1 \in I_1$.
+                <br>2. Разделим отрезок $I_1$ пополам точкой $c_1 = \frac{a_1 + b_1}{2}$ на два равных отрезка $\left[a_1, c_1\right]$ и $\left[c_1, b_1\right]$ длины $\frac{b_1 - a_1}{2}$. Поскольку в $I_1$ содержится бесконечно много членов последовательности, хотя бы в одной из половин также содержится бесконечно много членов $\{x_n\}$. Обозначим эту половину через $I_2 = [a_2, b_2]$ и выберем в ней член $x_{n_2} \in I_2$ с номером $n_2 > n_1$.
+                <br>3. Продолжая процесс деления пополам неограниченно, на $k$-м шаге получим отрезок $I_k = [a_k, b_k]$ длины $|I_k| = \frac{b_1 - a_1}{2^{k-1}}$, содержащий бесконечно много членов последовательности, и выберем в нём член $x_{n_k} \in I_k$ с номером $n_k > n_{k-1}$.
+                <br>4. Построенная система отрезков $\{I_k\}_{k=1}^\infty$ является вложенной ($I_{k+1} \subset I_k$) и стягивающейся ($\lim\limits_{k\to\infty} |I_k| = \lim\limits_{k\to\infty} \frac{b_1 - a_1}{2^{k-1}} = 0$). По лемме о вложенных отрезках существует единственная общая точка $c \in \bigcap_{k=1}^\infty I_k$.
+                <br>5. Так как и точка $c$, и элемент $x_{n_k}$ лежат в отрезке $I_k$, расстояние между ними не превосходит длины отрезка:
+                $$0 \le |x_{n_k} - c| \le b_k - a_k = \frac{b_1 - a_1}{2^{k-1}} \xrightarrow[k\to\infty]{} 0$$
+                По теореме о сжатой последовательности $\lim\limits_{k\to\infty} x_{n_k} = c$. Сходящаяся подпоследовательность выделена.
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=HNSjOIGiUxQ" target="_blank" rel="noopener">Теорема Больцано — Вейерштрасса. Подпоследовательности (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 13 -->
+    <article class="ticket-card" id="q13">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 13</span>
+                <h3 class="ticket-title">Монотонные последовательности. Теорема о существовании предела у монотонной и ограниченной последовательности</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Определения монотонных последовательностей (стр. 12 конспекта):</strong></p>
+            <ul>
+                <li><strong>Возрастающая:</strong> для всех $n \in \mathbb{N}$ выполняется $x_n < x_{n+1}$.</li>
+                <li><strong>Неубывающая:</strong> для всех $n \in \mathbb{N}$ выполняется $x_n \le x_{n+1}$.</li>
+                <li><strong>Убывающая:</strong> для всех $n \in \mathbb{N}$ выполняется $x_n > x_{n+1}$.</li>
+                <li><strong>Невозрастающая:</strong> для всех $n \in \mathbb{N}$ выполняется $x_n \ge x_{n+1}$.</li>
+            </ul>
+            <p>Все перечисленные последовательности объединяются общим названием <strong>монотонных</strong> (а при строгих знаках $<$ и $>$ — <em>строго монотонных</em>).</p>
+
+            <div class="proof-box">
+                <span class="proof-title">Теорема Вейерштрасса о пределе монотонной последовательности (стр. 20 конспекта)</span>
+                <strong>Формулировка:</strong> всякая монотонная и ограниченная числовая последовательность имеет конечный предел. А именно:
+                <ul>
+                    <li>неубывающая и ограниченная сверху последовательность сходится к своей точной верхней грани: $\lim\limits_{n\to\infty} x_n = \sup\{x_n\}$;</li>
+                    <li>невозрастающая и ограниченная снизу последовательность сходится к своей точной нижней грани: $\lim\limits_{n\to\infty} x_n = \inf\{x_n\}$.</li>
+                </ul>
+                <strong>Доказательство (для неубывающей последовательности):</strong>
+                <br>1. Пусть $x_n \le x_{n+1}$ и множество значений $X = \{x_n : n \in \mathbb{N}\}$ ограничено сверху. По принципу точной грани существует конечный супремум $M = \sup X \in \mathbb{R}$.
+                <br>2. Зададим произвольное $\varepsilon > 0$. По второму свойству супремума найдётся член последовательности с некоторым номером $N$ такой, что $x_N > M - \varepsilon$.
+                <br>3. В силу неубывания последовательности для всех номеров $n > N$ выполняется $x_n \ge x_N > M - \varepsilon$. С другой стороны, по первому свойству супремума $x_n \le M < M + \varepsilon$ для всех $n \in \mathbb{N}$.
+                <br>4. Объединяя неравенства, получаем $M - \varepsilon < x_n < M + \varepsilon \iff |x_n - M| < \varepsilon$ при всех $n > N$. По определению предела $\lim\limits_{n\to\infty} x_n = M = \sup\{x_n\}$.
+                <br><em>(Для невозрастающей и ограниченной снизу последовательности доказательство проводится симметрично с использованием свойств $m = \inf X$).</em>
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=aL145agf47s" target="_blank" rel="noopener">Предел монотонной последовательности. Теорема Вейерштрасса (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- РАЗДЕЛ III -->
+    <div class="section-banner">
+        <h2>Раздел III. Предел и непрерывность функции</h2>
+    </div>
+
+    <!-- Вопрос 14 -->
+    <article class="ticket-card" id="q14">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 14</span>
+                <h3 class="ticket-title">Предел функции в точке (определения предела функции по Коши и по Гейне)</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p>Пусть функция $y = f(x)$ определена на множестве $X$, содержащем некоторую проколотую окрестность точки $x_0$ (в самой точке $x_0$ функция может быть не определена — это не влияет на существование и значение предела, стр. 13 конспекта).</p>
+
+            <div class="formula-box">
+                <strong>1. Определение предела функции по Коши (на языке «$\varepsilon - \delta$», стр. 13 конспекта):</strong><br>
+                Число $A \in \mathbb{R}$ называется пределом функции $f(x)$ в точке $x_0$ ($\lim\limits_{x\to x_0} f(x) = A$), если для любого сколь угодно малого $\varepsilon > 0$ найдётся число $\delta = \delta(\varepsilon) > 0$ такое, что для всех $x \in X$, удовлетворяющих условию $0 < |x - x_0| < \delta$ (то есть $x \in (x_0 - \delta, x_0 + \delta) \setminus \{x_0\}$), выполняется неравенство $|f(x) - A| < \varepsilon$:
+                $$\lim_{x\to x_0} f(x) = A \iff \forall \varepsilon > 0 \; \exists \delta(\varepsilon) > 0 : \forall x \in X, \; 0 < |x - x_0| < \delta \implies |f(x) - A| < \varepsilon$$
+            </div>
+
+            <div class="formula-box">
+                <strong>2. Определение предела функции по Гейне (на языке последовательностей):</strong><br>
+                Число $A \in \mathbb{R}$ называется пределом функции $f(x)$ в точке $x_0$, если для любой последовательности значений аргумента $\{x_n\}_{n=1}^\infty$ ($x_n \in X, \; x_n \neq x_0$), сходящейся к точке $x_0$ ($\lim\limits_{n\to\infty} x_n = x_0$), соответствующая последовательность значений функции $\{f(x_n)\}_{n=1}^\infty$ сходится к числу $A$ ($\lim\limits_{n\to\infty} f(x_n) = A$).
+            </div>
+
+            <div class="example-box">
+                <span class="example-title">Пример из конспекта (стр. 13): доказать по Коши, что $\lim\limits_{x\to 1} (2x + 3) = 5$</span>
+                Оценим разность $|f(x) - 5| = |(2x + 3) - 5| = |2x - 2| = 2|x - 1|$. Чтобы выполнялось $2|x - 1| < \varepsilon$, достаточно потребовать $|x - 1| < \frac{\varepsilon}{2}$. Таким образом, для любого $\varepsilon > 0$ можно положить $\delta(\varepsilon) = \frac{\varepsilon}{2}$ (например, при $\varepsilon = 0.1$ берём $\delta = 0.05$).
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">Эквивалентность определений по Коши и по Гейне</span>
+                <strong>Теорема:</strong> определения предела функции по Коши и по Гейне равносильны.
+                <br><em>Идея доказательства:</em>
+                <br>1. <em>Коши $\implies$ Гейне:</em> для заданного $\varepsilon > 0$ берём $\delta > 0$ из определения Коши. Так как $x_n \to x_0$ ($x_n \neq x_0$), начиная с некоторого $N$ выполнено $0 < |x_n - x_0| < \delta$, откуда $|f(x_n) - A| < \varepsilon$, то есть $f(x_n) \to A$.
+                <br>2. <em>Гейне $\implies$ Коши (от противного):</em> если условие Коши нарушено, то $\exists \varepsilon_0 > 0$ такое, что для каждого $\delta_n = \frac{1}{n}$ найдётся точка $x_n$ ($0 < |x_n - x_0| < \frac{1}{n}$), в которой $|f(x_n) - A| \ge \varepsilon_0$. Тогда $x_n \to x_0$, но $f(x_n) \not\to A$, что противоречит определению Гейне.
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=UzfAt6DoN3E" target="_blank" rel="noopener">Предел функции. Определение по Коши и по Гейне (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 15 -->
+    <article class="ticket-card" id="q15">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 15</span>
+                <h3 class="ticket-title">Односторонние пределы. Предел функции на бесконечности. Бесконечные пределы</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>1. Односторонние пределы (стр. 14 конспекта):</strong></p>
+            <ul>
+                <li><strong>Правосторонний предел</strong> ($x \to x_0 + 0$ или $x \to x_0^+$ — аргумент приближается к $x_0$ справа, принимая значения $x > x_0$):
+                    <div class="math-line">$\lim\limits_{x\to x_0+0} f(x) = A \iff \forall \varepsilon > 0 \; \exists \delta(\varepsilon) > 0 : \forall x \in X \cap (x_0, x_0 + \delta) \implies |f(x) - A| < \varepsilon$</div>
+                </li>
+                <li><strong>Левосторонний предел</strong> ($x \to x_0 - 0$ или $x \to x_0^-$ — аргумент приближается к $x_0$ слева, принимая значения $x < x_0$):
+                    <div class="math-line">$\lim\limits_{x\to x_0-0} f(x) = A \iff \forall \varepsilon > 0 \; \exists \delta(\varepsilon) > 0 : \forall x \in X \cap (x_0 - \delta, x_0) \implies |f(x) - A| < \varepsilon$</div>
+                </li>
+                <li><em>Связь с двусторонним пределом:</em> $\lim\limits_{x\to x_0} f(x) = A \iff \lim\limits_{x\to x_0-0} f(x) = \lim\limits_{x\to x_0+0} f(x) = A$.</li>
+            </ul>
+
+            <p><strong>2. Предел функции на бесконечности (стр. 14 конспекта):</strong></p>
+            <ul>
+                <li><strong>При $x \to \infty$ (без знака):</strong>
+                    <div class="math-line">$\lim\limits_{x\to\infty} f(x) = A \iff \forall \varepsilon > 0 \; \exists N > 0 : \forall x \in X, \; |x| > N \implies |f(x) - A| < \varepsilon$</div>
+                </li>
+                <li><strong>При $x \to +\infty$:</strong> $\lim\limits_{x\to+\infty} f(x) = A \iff \forall \varepsilon > 0 \; \exists N > 0 : \forall x \in X, \; x > N \implies |f(x) - A| < \varepsilon$.</li>
+                <li><strong>При $x \to -\infty$:</strong> $\lim\limits_{x\to-\infty} f(x) = A \iff \forall \varepsilon > 0 \; \exists N > 0 : \forall x \in X, \; x < -N \implies |f(x) - A| < \varepsilon$.</li>
+            </ul>
+
+            <p><strong>3. Бесконечные пределы — бесконечно большие величины (ББВ, стр. 14 и 16 конспекта):</strong></p>
+            <ul>
+                <li>Функция $f(x)$ называется <strong>бесконечно большой (ББВ)</strong> при $x \to x_0$, если для любого сколь угодно большого числа $M > 0$ найдётся $\delta(M) > 0$ такое, что при $0 < |x - x_0| < \delta$ выполняется $|f(x)| > M$:
+                    <div class="math-line">$\lim\limits_{x\to x_0} f(x) = \infty \iff \forall M > 0 \; \exists \delta(M) > 0 : \forall x \in X, \; 0 < |x - x_0| < \delta \implies |f(x)| > M$</div>
+                </li>
+                <li>Аналогично для пределов со знаком: $\lim\limits_{x\to x_0} f(x) = +\infty \iff f(x) > M$ и $\lim\limits_{x\to x_0} f(x) = -\infty \iff f(x) < -M$.</li>
+                <li><strong>Теорема о связи ББВ и БМВ (стр. 17 конспекта):</strong> если $\alpha(x)$ — бесконечно малая ($\alpha(x) \neq 0$), то $f(x) = \frac{1}{\alpha(x)}$ — бесконечно большая; и обратно, если $f(x)$ — ББВ, то $\alpha(x) = \frac{1}{f(x)}$ — БМВ.</li>
+            </ul>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=8avM12rt9bA" target="_blank" rel="noopener">Предел функции по Гейне и Коши, односторонние пределы, предел на ∞ (Честная математика)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 16 -->
+    <article class="ticket-card" id="q16">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 16</span>
+                <h3 class="ticket-title">Первый замечательный предел (с выводом)</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Первый замечательный предел (стр. 22 конспекта):</strong>
+                $$\lim_{x\to 0} \frac{\sin x}{x} = 1 \quad \left(\text{откуда } \sin x \sim x \text{ при } x \to 0\right)$$
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">Геометрический вывод (стр. 22–23 конспекта)</span>
+                1. Рассмотрим окружность радиуса $R$ с центром в точке $O$. Пусть $OA$ — неподвижный радиус, $OB$ — подвижный радиус, образующий с $OA$ острый центральный угол $\angle AOB = x$, где $0 < x < \frac{\pi}{2}$.
+                <br>2. Соединим точки $A$ и $B$ хордой $AB$, а через точку $A$ проведём касательную к окружности ($AC \perp OA$) до пересечения с продолжением радиуса $OB$ в точке $C$.
+                <br>3. Сравним площади треугольника $AOB$, кругового сектора $AOB$ и прямоугольного треугольника $AOC$ (треугольник $AOB$ лежит внутри сектора $AOB$, который лежит внутри треугольника $AOC$):
+                $$S_{\triangle AOB} < S_{\text{сект. } AOB} < S_{\triangle AOC}$$
+                4. Выразим каждую площадь через радиус $R$ и радианную меру угла $x$ (учитывая, что $AC = R \operatorname{tg} x$):
+                $$\frac{1}{2} R^2 \sin x < \frac{1}{2} R^2 x < \frac{1}{2} R^2 \operatorname{tg} x$$
+                5. Сократим все части неравенства на положительное число $\frac{1}{2} R^2 > 0$:
+                $$\sin x < x < \operatorname{tg} x$$
+                6. Поскольку при $x \in \left(0, \frac{\pi}{2}\right)$ имеем $\sin x > 0$, разделим все части двойного неравенства на $\sin x$:
+                $$1 < \frac{x}{\sin x} < \frac{1}{\cos x}$$
+                7. Перейдём к обратным величинам (при этом знаки неравенства меняются на противоположные):
+                $$\cos x < \frac{\sin x}{x} < 1$$
+                8. Заметим, что функции $\cos x$ и $\frac{\sin x}{x}$ являются <strong>чётными</strong>: $\cos(-x) = \cos x$ и $\frac{\sin(-x)}{-x} = \frac{-\sin x}{-x} = \frac{\sin x}{x}$. Поэтому неравенство $\cos x < \frac{\sin x}{x} < 1$ справедливо и для отрицательных углов $x \in \left(-\frac{\pi}{2}, 0\right)$, то есть для всех $x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \setminus \{0\}$.
+                <br>9. Перейдём к пределу при $x \to 0$: так как $\lim\limits_{x\to 0} \cos x = 1$ и $\lim\limits_{x\to 0} 1 = 1$, по теореме о сжатой функции («о двух милиционерах») получаем:
+                $$\lim_{x\to 0} \frac{\sin x}{x} = 1$$
+            </div>
+
+            <div class="example-box">
+                <span class="example-title">Основные следствия первого замечательного предела (при $x \to 0$)</span>
+                <ul>
+                    <li>$\lim\limits_{x\to 0} \frac{\operatorname{tg} x}{x} = \lim\limits_{x\to 0} \left(\frac{\sin x}{x} \cdot \frac{1}{\cos x}\right) = 1 \cdot 1 = 1$;</li>
+                    <li>$\lim\limits_{x\to 0} \frac{\arcsin x}{x} = 1$ и $\lim\limits_{x\to 0} \frac{\operatorname{arctg} x}{x} = 1$;</li>
+                    <li>$\lim\limits_{x\to 0} \frac{1 - \cos x}{x^2} = \lim\limits_{x\to 0} \frac{2\sin^2(x/2)}{4(x/2)^2} = \frac{1}{2}$.</li>
+                </ul>
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=DJN8jCmEYdE" target="_blank" rel="noopener">Первый замечательный предел (Борис Трушин, таймкод 21:44)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 17 -->
+    <article class="ticket-card" id="q17">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 17</span>
+                <h3 class="ticket-title">Второй замечательный предел (с выводом)</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Второй замечательный предел (стр. 23–24 и 65–66 конспекта):</strong>
+                <div class="math-line">$\lim\limits_{n\to\infty} \left(1 + \frac{1}{n}\right)^n = e \approx 2.718281828459045...$</div>
+                <div class="math-line">Для функции: $\lim\limits_{x\to\infty} \left(1 + \frac{1}{x}\right)^x = e$, &nbsp; или при $y = \frac{1}{x} \to 0$: &nbsp; $\lim\limits_{y\to 0} (1 + y)^{\frac{1}{y}} = e$</div>
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">Вывод существования предела (доказательство по теореме Вейерштрасса)</span>
+                <strong>Этап 1. Существование предела последовательности $x_n = \left(1 + \frac{1}{n}\right)^n$:</strong>
+                <br>Разложим $x_n$ по формуле бинома Ньютона ($C_n^k = \frac{n(n-1)\dots(n-k+1)}{k!}$):
+                $$x_n = 1 + n \cdot \frac{1}{n} + \frac{n(n-1)}{2!} \cdot \frac{1}{n^2} + \frac{n(n-1)(n-2)}{3!} \cdot \frac{1}{n^3} + \dots + \frac{n(n-1)\dots 1}{n!} \cdot \frac{1}{n^n}$$
+                Внесём множители $\frac{1}{n^k}$ в числители, разделив каждую скобку на $n$:
+                $$x_n = 2 + \frac{1}{2!}\left(1 - \frac{1}{n}\right) + \frac{1}{3!}\left(1 - \frac{1}{n}\right)\left(1 - \frac{2}{n}\right) + \dots + \frac{1}{n!}\left(1 - \frac{1}{n}\right)\dots\left(1 - \frac{n-1}{n}\right)$$
+                <ul>
+                    <li><em>Монотонность (возрастание):</em> при замене $n$ на $n + 1$ число положительных слагаемых увеличивается на одно (добавляется $(n+1)$-е слагаемое), а в каждом прежнем слагаемом множители вида $\left(1 - \frac{k}{n}\right)$ возрастают, так как $1 - \frac{k}{n} < 1 - \frac{k}{n+1}$. Значит, $x_n < x_{n+1}$ при всех $n \in \mathbb{N}$.</li>
+                    <li><em>Ограниченность сверху:</em> заменим каждую положительную скобку $(1 - \frac{k}{n}) < 1$ на единицу, а факториал оценим снизу неравенством $k! = 1 \cdot 2 \cdot 3 \dots k \ge 1 \cdot 2 \cdot 2 \dots 2 = 2^{k-1}$:
+                    $$x_n < 1 + 1 + \frac{1}{2!} + \frac{1}{3!} + \dots + \frac{1}{n!} \le 1 + \left(1 + \frac{1}{2} + \frac{1}{4} + \dots + \frac{1}{2^{n-1}}\right) = 1 + \frac{1 - (1/2)^n}{1 - 1/2} < 1 + 2 = 3$$</li>
+                </ul>
+                Поскольку последовательность $\{x_n\}$ строго возрастает и ограничена сверху ($2 \le x_n < 3$), по теореме Вейерштрасса она имеет конечный предел, который обозначают числом $e \in (2, 3)$.
+
+                <br><strong>Этап 2. Переход к непрерывному аргументу $x \to \infty$:</strong>
+                <br>1. Пусть $x \to +\infty$ ($x \ge 1$). Обозначим $n = [x]$ (целая часть $x$), тогда $n \le x < n + 1$, откуда $\frac{1}{n+1} < \frac{1}{x} \le \frac{1}{n}$ и:
+                $$\left(1 + \frac{1}{n+1}\right)^n < \left(1 + \frac{1}{x}\right)^x < \left(1 + \frac{1}{n}\right)^{n+1}$$
+                Левая часть равна $\frac{(1 + \frac{1}{n+1})^{n+1}}{1 + \frac{1}{n+1}} \to \frac{e}{1} = e$, правая равна $\left(1 + \frac{1}{n}\right)^n \cdot \left(1 + \frac{1}{n}\right) \to e \cdot 1 = e$ при $n \to \infty$. По теореме о сжатой функции $\lim\limits_{x\to+\infty} \left(1 + \frac{1}{x}\right)^x = e$.
+                <br>2. Пусть $x \to -\infty$. Сделаем замену $x = -t$, где $t \to +\infty$:
+                $$\left(1 + \frac{1}{x}\right)^x = \left(1 - \frac{1}{t}\right)^{-t} = \left(\frac{t - 1}{t}\right)^{-t} = \left(\frac{t}{t - 1}\right)^t = \left(1 + \frac{1}{t - 1}\right)^{t - 1} \cdot \left(1 + \frac{1}{t - 1}\right) \xrightarrow[t\to+\infty]{} e \cdot 1 = e$$
+                3. Сделав замену $y = \frac{1}{x}$ ($y \to 0$ при $x \to \infty$), получаем $\lim\limits_{y\to 0} (1 + y)^{\frac{1}{y}} = e$.
+            </div>
+
+            <div class="example-box">
+                <span class="example-title">Обобщения и примеры из конспекта (стр. 23–24)</span>
+                <ul>
+                    <li>$\lim\limits_{x\to\infty} \left(1 + \frac{k}{x}\right)^x = e^k$, &nbsp; $\lim\limits_{y\to 0} (1 + ky)^{\frac{1}{y}} = e^k$;</li>
+                    <li>$\lim\limits_{x\to\infty} \left(1 - \frac{2}{x}\right)^x = e^{-2}$; &nbsp; $\lim\limits_{x\to 0} (1 + 4x)^{\frac{1}{x}} = e^4$; &nbsp; $\lim\limits_{x\to 0} \left(1 + \frac{x}{2}\right)^{\frac{1}{x}} = e^{1/2} = \sqrt{e}$.</li>
+                </ul>
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=YzFKUOOGtgU" target="_blank" rel="noopener">Второй замечательный предел (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 18 -->
+    <article class="ticket-card" id="q18">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 18</span>
+                <h3 class="ticket-title">Непрерывность функции в точке. Непрерывность основных элементарных функций</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Определение 1 (через предел, стр. 26 конспекта):</strong> функция $y = f(x)$ называется <strong>непрерывной в точке $x_0$</strong>, если выполнены три условия:
+                <ol>
+                    <li>функция определена в точке $x_0$ и некоторой её окрестности ($\exists f(x_0)$);</li>
+                    <li>существует конечный предел функции в этой точке ($\exists \lim\limits_{x\to x_0} f(x) < \infty$);</li>
+                    <li>этот предел равен значению функции в самой точке $x_0$: $\lim\limits_{x\to x_0} f(x) = f(x_0)$.</li>
+                </ol>
+            </div>
+
+            <p><strong>Определение 2 (на языке «$\varepsilon - \delta$»):</strong> $\forall \varepsilon > 0 \; \exists \delta(\varepsilon) > 0 : \forall x \in X, \; |x - x_0| < \delta \implies |f(x) - f(x_0)| < \varepsilon$ (здесь точка $x = x_0$ не выкалывается).</p>
+            <p><strong>Определение 3 (на языке приращений, стр. 26 конспекта):</strong> обозначим $\Delta x = x - x_0$ — приращение аргумента, $\Delta y = f(x_0 + \Delta x) - f(x_0)$ — приращение функции. Функция $y = f(x)$ непрерывна в точке $x_0$, если она определена в этой точке и бесконечно малому приращению аргумента соответствует бесконечно малое приращение функции: $\lim\limits_{\Delta x \to 0} \Delta y = 0$.</p>
+            <p><strong>Односторонняя непрерывность (стр. 27 конспекта):</strong> функция непрерывна в точке $x_0$ <em>слева</em>, если $\lim\limits_{x\to x_0-0} f(x) = f(x_0)$, и <em>справа</em>, если $\lim\limits_{x\to x_0+0} f(x) = f(x_0)$. Функция непрерывна в точке $x_0$ тогда и только тогда, когда она непрерывна в этой точке и слева, и справа.</p>
+
+            <div class="formula-box">
+                <strong>Непрерывность основных элементарных функций:</strong><br>
+                Все основные элементарные функции — степенная ($x^\alpha$), показательная ($a^x$), логарифмическая ($\log_a x$), тригонометрические ($\sin x, \cos x, \operatorname{tg} x, \operatorname{ctg} x$) и обратные тригонометрические ($\arcsin x, \arccos x, \operatorname{arctg} x, \operatorname{arcctg} x$) — непрерывны в каждой точке своей области определения.
+                <br><strong>Теорема:</strong> всякая элементарная функция (полученная из основных элементарных с помощью конечного числа арифметических операций и композиций) непрерывна в каждой точке своей области определения.
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=6zOykLVucvY" target="_blank" rel="noopener">Математический анализ, 5 урок, Непрерывность функции (DA VINCI)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 19 -->
+    <article class="ticket-card" id="q19">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 19</span>
+                <h3 class="ticket-title">Локальные свойства непрерывных функций</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p>Локальными называются свойства, выполняющиеся в самой точке $x_0$ или в некоторой достаточно малой её окрестности (стр. 27 конспекта):</p>
+            <ol>
+                <li><strong>Арифметические операции над непрерывными функциями:</strong> если функции $f(x)$ и $\varphi(x)$ непрерывны в точке $x_0$, то в этой точке непрерывны их сумма $f(x) + \varphi(x)$, разность $f(x) - \varphi(x)$, произведение $f(x) \cdot \varphi(x)$, а при условии $\varphi(x_0) \neq 0$ — и частное $\frac{f(x)}{\varphi(x)}$.
+                    <br><em>Обоснование:</em> следует из арифметических свойств пределов: $\lim\limits_{x\to x_0} [f(x) + \varphi(x)] = \lim\limits_{x\to x_0} f(x) + \lim\limits_{x\to x_0} \varphi(x) = f(x_0) + \varphi(x_0)$.
+                    <br><em>Пример из конспекта:</em> $f(x) = x^2$ и $\varphi(x) = \sqrt{x}$ непрерывны при $x \ge 0$, значит $x^2 + \sqrt{x}$ и $x^2\sqrt{x}$ непрерывны при $x \ge 0$, а $\frac{x^2}{\sqrt{x}}$ — при $x > 0$.</li>
+                <li><strong>Теорема об устойчивости (сохранении) знака непрерывной функции:</strong> если функция $y = f(x)$ непрерывна в точке $x_0$ и $f(x_0) > 0$ (или $f(x_0) < 0$), то существует такая $\delta$-окрестность точки $x_0$, в которой функция сохраняет тот же знак, что и в точке $x_0$ (то есть $f(x) > 0$, соответственно $f(x) < 0$, для всех $x \in (x_0 - \delta, x_0 + \delta)$).
+                    <br><em>Доказательство:</em> пусть $f(x_0) > 0$. В определении непрерывности по Коши выберем $\varepsilon = \frac{f(x_0)}{2} > 0$. Тогда найдётся $\delta > 0$ такое, что при $|x - x_0| < \delta$ выполнено $|f(x) - f(x_0)| < \frac{f(x_0)}{2}$, откуда $f(x) > f(x_0) - \frac{f(x_0)}{2} = \frac{f(x_0)}{2} > 0$.</li>
+                <li><strong>Непрерывность сложной функции (композиции):</strong> если функция $u = \varphi(x)$ непрерывна в точке $x_0$, а внешняя функция $y = f(u)$ непрерывна в соответствующей точке $u_0 = \varphi(x_0)$, то сложная функция $y = f(\varphi(x))$ непрерывна в точке $x_0$:
+                    <div class="math-line">$\lim\limits_{x\to x_0} f(\varphi(x)) = f\left(\lim\limits_{x\to x_0} \varphi(x)\right) = f(\varphi(x_0))$</div>
+                    <em>Пример из конспекта:</em> $y = e^{\sqrt{x}}$ непрерывна при всех $x \ge 0$ как композиция $f(u) = e^u$ и $u = \sqrt{x}$.</li>
+                <li><strong>Локальная ограниченность:</strong> если функция $f(x)$ непрерывна в точке $x_0$, то она ограничена в некоторой окрестности этой точки ($\exists \delta > 0, \, M > 0 : |x - x_0| < \delta \implies |f(x)| \le M$).</li>
+            </ol>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=6zOykLVucvY" target="_blank" rel="noopener">Математический анализ, 5 урок, Непрерывность функции (DA VINCI)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 20 -->
+    <article class="ticket-card" id="q20">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 20</span>
+                <h3 class="ticket-title">Непрерывность функции на отрезке. Теоремы Вейерштрасса, Больцано — Коши и Кантора</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Определение:</strong> функция $y = f(x)$ называется <strong>непрерывной на отрезке $[a, b]$</strong>, если она непрерывна в каждой внутренней точке $x \in (a, b)$, непрерывна справа в левом конце $a$ ($\lim\limits_{x\to a+0} f(x) = f(a)$) и непрерывна слева в правом конце $b$ ($\lim\limits_{x\to b-0} f(x) = f(b)$).</p>
+
+            <div class="formula-box">
+                <strong>1. Первая теорема Больцано — Коши (о нуле функции, стр. 30 конспекта):</strong><br>
+                Если функция $y = f(x)$ непрерывна на отрезке $[a, b]$ и на концах этого отрезка принимает значения разных знаков ($f(a) \cdot f(b) < 0$), то внутри отрезка существует хотя бы одна точка $x_0 \in (a, b)$, в которой функция обращается в нуль: $f(x_0) = 0$.
+                <br><em>Геометрический смысл:</em> непрерывная кривая, концы которой лежат по разные стороны от оси $Ox$, обязана пересечь эту ось хотя бы в одной точке.
+            </div>
+
+            <div class="formula-box">
+                <strong>2. Вторая теорема Больцано — Коши (о промежуточном значении, стр. 30–31 конспекта):</strong><br>
+                Если функция $y = f(x)$ непрерывна на отрезке $[a, b]$ и $f(a) = A$, $f(b) = B$ ($A \neq B$), то каково бы ни было число $C$, заключённое между $A$ и $B$ ($A < C < B$ или $B < C < A$), найдётся точка $c \in (a, b)$ такая, что $f(c) = C$.
+                <br><em>Доказательство:</em> применяется первая теорема к вспомогательной функции $\varphi(x) = f(x) - C$, которая на концах принимает значения $A - C$ и $B - C$ разных знаков.
+                <br><em>Следствие (стр. 31 конспекта):</em> образом отрезка при непрерывном отображении является отрезок $[m, M]$ (множество значений представляет собой связный промежуток).
+            </div>
+
+            <div class="formula-box">
+                <strong>3. Первая теорема Вейерштрасса (об ограниченности, стр. 31 конспекта):</strong><br>
+                Если функция $y = f(x)$ определена и непрерывна на замкнутом отрезке $[a, b]$, то она ограничена на этом отрезке:
+                $$\exists M > 0 \; \forall x \in [a, b] : |f(x)| \le M$$
+            </div>
+
+            <div class="formula-box">
+                <strong>4. Вторая теорема Вейерштрасса (о достижении точных граней, стр. 31 конспекта):</strong><br>
+                Если функция $y = f(x)$ определена и непрерывна на замкнутом отрезке $[a, b]$, то она достигает на этом отрезке своих точных нижней и верхней граней (то есть принимает наименьшее и наибольшее значения), то есть найдутся точки $x_1, x_2 \in [a, b]$ такие, что:
+                $$f(x_1) = m = \inf_{[a,b]} f(x) \le f(x) \le M = \sup_{[a,b]} f(x) = f(x_2)$$
+                <em>Замечание:</em> для интервала $(a, b)$ теоремы неверны (например, $f(x) = \frac{1}{x}$ непрерывна на $(0, 1)$, но не ограничена).
+            </div>
+
+            <div class="formula-box">
+                <strong>5. Теорема Кантора — Гейне (о равномерной непрерывности):</strong><br>
+                Функция $f(x)$ называется <em>равномерно непрерывной</em> на множестве $X$, если для любого $\varepsilon > 0$ найдётся единое для всего множества число $\delta = \delta(\varepsilon) > 0$ (не зависящее от выбора точек) такое, что для любых двух точек $x_1, x_2 \in X$, удалённых меньше чем на $\delta$, выполнено $|f(x_1) - f(x_2)| < \varepsilon$.
+                <br><strong>Теорема Кантора:</strong> всякая функция, непрерывная на замкнутом отрезке $[a, b]$, равномерно непрерывна на нём:
+                $$\forall \varepsilon > 0 \; \exists \delta(\varepsilon) > 0 \; \forall x_1, x_2 \in [a, b] \; (|x_1 - x_2| < \delta) \implies |f(x_1) - f(x_2)| < \varepsilon$$
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразборы на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=V7bU_F2_bfQ" target="_blank" rel="noopener">Свойства функций на отрезке. Теоремы Вейерштрасса и Коши (Борис Трушин)</a>
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=CJsptz95XYw" target="_blank" rel="noopener">Теорема Кантора — Гейне. Равномерная непрерывность (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 21 -->
+    <article class="ticket-card" id="q21">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 21</span>
+                <h3 class="ticket-title">Точки разрыва. Классификация точек разрыва: разрывы первого и второго рода</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Определение (стр. 28–29 конспекта):</strong> точка $x_0$ называется <strong>точкой разрыва</strong> функции $y = f(x)$, если функция определена в некоторой проколотой окрестности точки $x_0$, но в самой точке $x_0$ нарушено хотя бы одно из трёх условий непрерывности (функция не определена в $x_0$, не существует конечного предела $\lim\limits_{x\to x_0} f(x)$, или этот предел не равен $f(x_0)$).</p>
+
+            <table class="custom-table">
+                <thead>
+                    <tr>
+                        <th>Тип разрыва</th>
+                        <th>Условие на односторонние пределы</th>
+                        <th>Примеры (включая из конспекта, стр. 29–30)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Разрыв 1-го рода (устранимый разрыв)</strong></td>
+                        <td>Существуют оба конечных односторонних предела и они равны между собой:
+                            $$\lim_{x\to x_0-0} f(x) = \lim_{x\to x_0+0} f(x) = A < \infty$$
+                            но либо $f(x_0) \neq A$, либо функция в точке $x_0$ не определена. Разрыв можно «устранить», доопределив $f(x_0) = A$.</td>
+                        <td>1) $f(x) = \frac{\sin x}{x}$ в точке $x_0 = 0$ ($A = 1$, $f(0)$ не определена);<br>
+                            2) Пример из конспекта (стр. 29): $\lim\limits_{x\to 1-} f(x) = \lim\limits_{x\to 1+} f(x) = 2$, но $f(1) = 0 \neq 2$.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Разрыв 1-го рода (скачок)</strong></td>
+                        <td>Существуют оба конечных односторонних предела, но они не равны друг другу:
+                            $$\lim_{x\to x_0-0} f(x) \neq \lim_{x\to x_0+0} f(x)$$
+                            Величина $h = |f(x_0 + 0) - f(x_0 - 0)|$ называется <strong>скачком функции</strong> в точке $x_0$.</td>
+                        <td>1) $f(x) = \operatorname{sgn}(x)$ в $x_0 = 0$ ($\lim\limits_{x\to 0-} = -1$, $\lim\limits_{x\to 0+} = +1$, скачок равен $2$);<br>
+                            2) Пример из конспекта (стр. 29): $\lim\limits_{x\to 0-} f(x) = -1$, $\lim\limits_{x\to 0+} f(x) = 2$.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Разрыв 2-го рода</strong></td>
+                        <td>Хотя бы один из односторонних пределов в точке $x_0$ <strong>не существует</strong> (как конечное число) или равен <strong>бесконечности</strong> ($\pm\infty$).</td>
+                        <td>1) $f(x) = \frac{1}{x}$ в точке $x_0 = 0$ ($\lim\limits_{x\to 0\pm} = \pm\infty$);<br>
+                            2) $f(x) = \sin\left(\frac{1}{x}\right)$ при $x_0 = 0$ (пределы не существуют);<br>
+                            3) Примеры из конспекта (стр. 30): $\lim\limits_{x\to 0\pm} f(x) = +\infty$; $\lim\limits_{x\to 3+} f(x) = 4, \; \lim\limits_{x\to 3-} f(x) = -\infty$.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=mxP1Ig2Ejvw" target="_blank" rel="noopener">Точки разрыва. Функции Дирихле и Римана (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 22 -->
+    <article class="ticket-card" id="q22">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 22</span>
+                <h3 class="ticket-title">Сравнение бесконечно малых функций. О-символика (О-большое и о-малое). Эквивалентные БМВ</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p>Функция $\alpha(x)$ называется <strong>бесконечно малой величиной (БМВ)</strong> при $x \to x_0$ (или $x \to \infty$), если $\lim\limits_{x\to x_0} \alpha(x) = 0$. Для сравнения скорости стремления к нулю двух БМВ $\alpha_1(x)$ и $\alpha_2(x)$ вычисляют предел их отношения $A = \lim\limits_{x\to x_0} \frac{\alpha_1(x)}{\alpha_2(x)}$ (стр. 20–21 конспекта):</p>
+            <ul>
+                <li><strong>$A = 0$ («о-малое»):</strong> $\alpha_1(x)$ стремится к нулю быстрее, чем $\alpha_2(x)$ — это <strong>БМВ более высокого порядка малости</strong> по сравнению с $\alpha_2(x)$. Записывается:
+                    <div class="math-line">$\alpha_1(x) = o(\alpha_2(x)) \quad (\text{например, } x^2 = o(x) \text{ при } x \to 0, \text{ так как } \lim\limits_{x\to 0} \frac{x^2}{x} = 0)$</div>
+                </li>
+                <li><strong>$A = \infty$:</strong> $\alpha_2(x)$ — БМВ более высокого порядка малости по сравнению с $\alpha_1(x)$, то есть $\alpha_2(x) = o(\alpha_1(x))$.</li>
+                <li><strong>$A \neq 0, \; A \in \mathbb{R}$ (конечное ненулевое число):</strong> $\alpha_1(x)$ и $\alpha_2(x)$ — <strong>БМВ одного порядка малости</strong> (например, $2x^2 + 3x$ и $5x - x^2$ при $x \to 0$, отношение стремится к $3/5$).</li>
+                <li><strong>О-символика («О-большое»):</strong> записывают $f(x) = O(g(x))$ при $x \to x_0$, если отношение $\frac{f(x)}{g(x)}$ <strong>ограничено</strong> в некоторой проколотой окрестности точки $x_0$: $\exists C > 0 \; \exists \delta > 0 : 0 < |x - x_0| < \delta \implies |f(x)| \le C \cdot |g(x)|$. (В частности, если $\lim \frac{\alpha_1}{\alpha_2} = A \neq 0$, то $\alpha_1 = O(\alpha_2)$ и $\alpha_2 = O(\alpha_1)$).</li>
+                <li><strong>$A = 1$ (эквивалентные БМВ):</strong> если $\lim\limits_{x\to x_0} \frac{\alpha_1(x)}{\alpha_2(x)} = 1$, то БМВ называются <strong>эквивалентными</strong>: $\alpha_1(x) \sim \alpha_2(x)$ при $x \to x_0$ (равносильно: $\alpha_1(x) - \alpha_2(x) = o(\alpha_2(x))$).</li>
+            </ul>
+
+            <div class="formula-box">
+                <strong>Таблица эквивалентных БМВ при $x \to 0$ (стр. 24 конспекта):</strong>
+                <div class="math-line">$\sin x \sim x, \qquad \operatorname{tg} x \sim x, \qquad \arcsin x \sim x, \qquad \operatorname{arctg} x \sim x, \qquad 1 - \cos x \sim \frac{x^2}{2}$</div>
+                <div class="math-line">$e^x - 1 \sim x, \qquad a^x - 1 \sim x \ln a \; (a > 0), \qquad \ln(1 + x) \sim x, \qquad \log_a(1 + x) \sim \frac{x}{\ln a}, \qquad (1 + x)^\alpha - 1 \sim \alpha x$</div>
+                <strong>Теорема о замене на эквивалентные (стр. 25 конспекта):</strong> если $\alpha_1(x) \sim \beta_1(x)$ и $\alpha_2(x) \sim \beta_2(x)$ при $x \to x_0$, то предел их отношения не меняется при замене множителей числителя и знаменателя на эквивалентные:
+                $$\lim_{x\to x_0} \frac{\alpha_1(x)}{\alpha_2(x)} = \lim_{x\to x_0} \frac{\beta_1(x)}{\beta_2(x)}$$
+                <em>Важно:</em> в разности или сумме заменять на эквивалентные можно только если главные члены не сокращаются в тождественный ноль!
+            </div>
+
+            <p><strong>Сравнение многочленов (стр. 24 конспекта):</strong> бесконечно большой многочлен при $x \to \infty$ эквивалентен своей старшей степени ($a_n x^n + \dots + a_0 \sim a_n x^n$), а бесконечно малый многочлен при $x \to 0$ — своей младшей ненулевой степени ($a_n x^n + \dots + a_k x^k \sim a_k x^k$).</p>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=L1Qn2LEweeI" target="_blank" rel="noopener">О-БОЛЬШОЕ и о-малое. Бесконечно большие и малые (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- РАЗДЕЛ IV -->
+    <div class="section-banner">
+        <h2>Раздел IV. Дифференциальное исчисление</h2>
+    </div>
+
+    <!-- Вопрос 23 -->
+    <article class="ticket-card" id="q23">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 23</span>
+                <h3 class="ticket-title">Производная. Определение производной функции</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p>Рассмотрим функцию $y = f(x)$, определённую на некотором интервале $(a, b)$. Возьмём фиксированную точку $x \in (a, b)$ и придадим аргументу $x$ приращение $\Delta x \neq 0$ так, чтобы точка $x + \Delta x \in (a, b)$. Тогда значение функции получит приращение:</p>
+            <div class="math-line">$\Delta y = f(x + \Delta x) - f(x)$</div>
+
+            <div class="formula-box">
+                <strong>Определение производной (стр. 34 конспекта):</strong> <strong>производной функции</strong> $y = f(x)$ в точке $x$ называется конечный предел отношения приращения функции $\Delta y$ к приращению аргумента $\Delta x$ при стремлении $\Delta x$ к нулю (если этот предел существует):
+                $$f'(x) = y'(x) = \frac{dy}{dx} = \lim_{\Delta x \to 0} \frac{\Delta y}{\Delta x} = \lim_{\Delta x \to 0} \frac{f(x + \Delta x) - f(x)}{\Delta x}$$
+            </div>
+
+            <ul>
+                <li>Функция, имеющая конечную производную в точке $x$, называется <strong>дифференцируемой</strong> в этой точке.</li>
+                <li>Если производная существует в каждой точке интервала $(a, b)$, то $f'(x)$ определена на $(a, b)$ как новая функция.</li>
+                <li>Операция нахождения производной называется <strong>дифференцированием</strong> функции.</li>
+            </ul>
+
+            <div class="example-box">
+                <span class="example-title">Пример вывода по определению из конспекта (стр. 38): $( \sin x )' = \cos x$</span>
+                $$\begin{aligned}
+                (\sin x)' &= \lim_{\Delta x \to 0} \frac{\sin(x + \Delta x) - \sin x}{\Delta x} = \lim_{\Delta x \to 0} \frac{2 \sin\frac{\Delta x}{2} \cos\left(x + \frac{\Delta x}{2}\right)}{\Delta x} = \\
+                &= \lim_{\Delta x \to 0} \frac{\sin(\Delta x / 2)}{\Delta x / 2} \cdot \lim_{\Delta x \to 0} \cos\left(x + \frac{\Delta x}{2}\right) = 1 \cdot \cos x = \cos x
+                \end{aligned}$$
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=ym3qiLq42r0" target="_blank" rel="noopener">Касательная. Геометрический смысл производной и дифференциала (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 24 -->
+    <article class="ticket-card" id="q24">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 24</span>
+                <h3 class="ticket-title">Геометрический смысл производной. Уравнение касательной</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Геометрический вывод (стр. 35 конспекта):</strong></p>
+            <ol>
+                <li>На графике функции $y = f(x)$ зафиксируем точку $M(x_0, f(x_0))$ и возьмём соседнюю точку $P(x_0 + \Delta x, f(x_0 + \Delta x))$.</li>
+                <li>Проведём через $M$ и $P$ <strong>секущую</strong> $MP$. Пусть она образует с положительным направлением оси $Ox$ угол $\varphi$. Из прямоугольного треугольника с катетами $\Delta x$ и $\Delta y$ угловой коэффициент секущей равен:
+                    <div class="math-line">$k_{\text{сек}} = \operatorname{tg} \varphi = \frac{\Delta y}{\Delta x} = \frac{f(x_0 + \Delta x) - f(x_0)}{\Delta x}$</div>
+                </li>
+                <li>Устремим $\Delta x \to 0$. Тогда точка $P$ неограниченно приближается вдоль кривой к точке $M$, а секущая $MP$ поворачивается вокруг $M$ и занимает предельное положение — прямую, которая называется <strong>касательной</strong> к графику функции в точке $M$. Пусть $\alpha$ — угол наклона касательной к оси $Ox$.</li>
+            </ol>
+
+            <div class="formula-box">
+                <strong>Геометрический смысл производной:</strong> значение производной $f'(x_0)$ функции $y = f(x)$ в точке $x_0$ равно угловому коэффициенту $k = \operatorname{tg} \alpha$ касательной, проведённой к графику этой функции в точке $M(x_0, f(x_0))$:
+                $$f'(x_0) = \operatorname{tg} \alpha = k$$
+                <strong>Уравнение касательной (стр. 35 конспекта):</strong>
+                $$y - f(x_0) = f'(x_0) \cdot (x - x_0)$$
+                <strong>Уравнение нормали</strong> (прямой, проходящей через точку касания перпендикулярно касательной, при $f'(x_0) \neq 0$):
+                $$y - f(x_0) = -\frac{1}{f'(x_0)} \cdot (x - x_0)$$
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=ym3qiLq42r0" target="_blank" rel="noopener">Касательная. Геометрический смысл производной и дифференциала (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 25 -->
+    <article class="ticket-card" id="q25">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 25</span>
+                <h3 class="ticket-title">Механический смысл производной</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Механический (физический) смысл производной (стр. 35 и 41 конспекта):</strong></p>
+            <p>Пусть материальная точка движется прямолинейно по закону $S = S(t)$, где $t$ — время, а $S$ — путь, пройденный точкой от начала отсчёта к моменту времени $t$.</p>
+            <ul>
+                <li>За промежуток времени от $t$ до $t + \Delta t$ точка пройдёт путь $\Delta S = S(t + \Delta t) - S(t)$.</li>
+                <li>Отношение пройденного пути ко времени есть <strong>средняя скорость</strong> движения за промежуток времени $\Delta t$:
+                    <div class="math-line">$v_{\text{ср}} = \frac{\Delta S}{\Delta t} = \frac{S(t + \Delta t) - S(t)}{\Delta t}$</div>
+                </li>
+                <li>Переходя к пределу при $\Delta t \to 0$, получаем скорость в данный момент времени $t$:</li>
+            </ul>
+
+            <div class="formula-box">
+                <strong>Механический смысл первой и второй производных:</strong>
+                <ul>
+                    <li>Первая производная пути по времени $S'(t) = \lim\limits_{\Delta t \to 0} \frac{\Delta S}{\Delta t} = v(t)$ есть <strong>мгновенная скорость</strong> материальной точки в момент времени $t$.</li>
+                    <li>Вторая производная пути по времени $S''(t) = v'(t) = a(t)$ есть <strong>мгновенное ускорение</strong> точки в момент времени $t$ (стр. 41 конспекта).</li>
+                </ul>
+                <em>Экономический смысл (стр. 35 конспекта):</em> если $y = f(t)$ — объём произведённой продукции за время $t$, то производная $f'(t)$ — производительность труда в момент времени $t$.
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=7bG4LlTiBX0" target="_blank" rel="noopener">Урок 320. Производная функции и ее геометрический/физический смысл (Павел Виктор)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 26 -->
+    <article class="ticket-card" id="q26">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 26</span>
+                <h3 class="ticket-title">Дифференцируемость функции. Определение дифференциала. Эквивалентность дифференцируемости и конечной производной</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Определение дифференцируемости функции (стр. 41 конспекта):</strong><br>
+                Функция $y = f(x)$ называется <strong>дифференцируемой в точке $x$</strong>, если её полное приращение $\Delta y = f(x + \Delta x) - f(x)$ в этой точке можно представить в виде суммы двух слагаемых — линейного относительно $\Delta x$ и нелинейного (БМВ более высокого порядка малости, чем $\Delta x$):
+                $$\Delta y = A \cdot \Delta x + \alpha(\Delta x) \cdot \Delta x = A \cdot \Delta x + o(\Delta x) \quad \text{при } \Delta x \to 0$$
+                где $A$ — не зависящее от $\Delta x$ число, а $\alpha(\Delta x) \to 0$ при $\Delta x \to 0$.
+            </div>
+
+            <p><strong>Определение дифференциала функции (стр. 41–43 конспекта):</strong> <strong>дифференциалом $dy$</strong> (или $df(x)$) функции $y = f(x)$ в точке $x$ называется главная линейная относительно $\Delta x$ часть приращения функции, равная произведению производной на приращение независимой переменной (причём для независимой переменной $dx = \Delta x$):</p>
+            <div class="math-line">$dy = f'(x) \cdot \Delta x = f'(x) \cdot dx$</div>
+            <p><strong>Геометрический смысл дифференциала (стр. 42–43 конспекта):</strong> $dy = \operatorname{tg} \alpha \cdot \Delta x = KN$ — это приращение ординаты <strong>касательной</strong>, проведённой к графику функции $y = f(x)$ в данной точке, когда аргумент $x$ получает приращение $\Delta x$ (в отличие от $\Delta y$, которое является приращением ординаты самой кривой).</p>
+            <p><strong>Применение в приближённых вычислениях (стр. 43–44 конспекта):</strong> так как $\Delta y \approx dy$ при малых $\Delta x$, имеем $f(x_0 + \Delta x) \approx f(x_0) + f'(x_0) \cdot \Delta x$ (например, $\sqrt{24} = \sqrt{25 - 1} \approx 5 + \frac{1}{10}(-1) = 4.9$).</p>
+
+            <div class="proof-box">
+                <span class="proof-title">Теорема об эквивалентности дифференцируемости и существования конечной производной</span>
+                <strong>Формулировка:</strong> для функции одной переменной $y = f(x)$ дифференцируемость в точке $x$ эквивалентна существованию в этой точке конечной производной $f'(x)$, причём $A = f'(x)$.
+                <br><strong>Доказательство:</strong>
+                <br>1. <em>Необходимость ($\implies$):</em> пусть функция $f(x)$ дифференцируема в точке $x$, то есть $\Delta y = A \cdot \Delta x + \alpha(\Delta x) \cdot \Delta x$, где $\alpha(\Delta x) \to 0$ при $\Delta x \to 0$. Разделим обе части на $\Delta x \neq 0$:
+                $$\frac{\Delta y}{\Delta x} = A + \alpha(\Delta x)$$
+                Перейдём к пределу при $\Delta x \to 0$: $\lim\limits_{\Delta x \to 0} \frac{\Delta y}{\Delta x} = \lim\limits_{\Delta x \to 0} (A + \alpha(\Delta x)) = A + 0 = A$. Значит, конечная производная существует и $f'(x) = A$.
+                <br>2. <em>Достаточность ($\Longleftarrow$):</em> пусть существует конечная производная $f'(x) = \lim\limits_{\Delta x \to 0} \frac{\Delta y}{\Delta x}$. По теореме о связи предела и БМВ дробь $\frac{\Delta y}{\Delta x}$ можно представить как сумму её предела и БМВ $\alpha(\Delta x)$:
+                $$\frac{\Delta y}{\Delta x} = f'(x) + \alpha(\Delta x), \quad \text{где } \lim_{\Delta x \to 0} \alpha(\Delta x) = 0$$
+                Умножив на $\Delta x$, получаем $\Delta y = f'(x) \cdot \Delta x + \alpha(\Delta x) \cdot \Delta x$ (при $\Delta x = 0$ равенство также верно: $0 = 0$). Следовательно, $f(x)$ дифференцируема в точке $x$ и $A = f'(x)$.
+            </div>
+
+            <p><strong>Следствие (стр. 40 конспекта):</strong> если функция дифференцируема в точке $x_0$, то она <em>непрерывна</em> в этой точке ($\lim\limits_{\Delta x \to 0} \Delta y = \lim\limits_{\Delta x \to 0} [f'(x_0)\Delta x + \alpha(\Delta x)\Delta x] = 0$). Обратное неверно (пример: $y = |x|$ непрерывна в $0$, но не дифференцируема).</p>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=dx_GkybeWjA" target="_blank" rel="noopener">Дифференцируемая функция. Дифференциал (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 27 -->
+    <article class="ticket-card" id="q27">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 27</span>
+                <h3 class="ticket-title">Производная суммы, произведения, частного. Производная обратной функции и композиции</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p>Пусть $U = U(x)$ и $V = V(x)$ — функции, дифференцируемые в точке $x$ (стр. 36–38 конспекта):</p>
+
+            <div class="proof-box">
+                <span class="proof-title">1. Производная алгебраической суммы: $(U \pm V)' = U' \pm V'$</span>
+                Дадим аргументу приращение $\Delta x$. Тогда $\Delta(U \pm V) = (U + \Delta U \pm V \pm \Delta V) - (U \pm V) = \Delta U \pm \Delta V$. Разделим на $\Delta x$ и перейдём к пределу:
+                $$(U \pm V)' = \lim_{\Delta x \to 0} \frac{\Delta U \pm \Delta V}{\Delta x} = \lim_{\Delta x \to 0} \frac{\Delta U}{\Delta x} \pm \lim_{\Delta x \to 0} \frac{\Delta V}{\Delta x} = U' \pm V'$$
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">2. Производная произведения: $(U \cdot V)' = U'V + UV'$</span>
+                Приращение произведения: $\Delta(UV) = (U + \Delta U)(V + \Delta V) - UV = \Delta U \cdot V + U \cdot \Delta V + \Delta U \cdot \Delta V$. Разделим на $\Delta x$ и перейдём к пределу при $\Delta x \to 0$ (учитывая, что в силу непрерывности $\Delta U \to 0$):
+                $$(UV)' = \lim_{\Delta x \to 0} \left(\frac{\Delta U}{\Delta x} V + U \frac{\Delta V}{\Delta x} + \Delta U \frac{\Delta V}{\Delta x}\right) = U'V + UV' + 0 \cdot V' = U'V + UV'$$
+                <em>Следствие 1:</em> $(C \cdot U)' = C \cdot U'$ (постоянный множитель выносится за знак производной, так как $C' = 0$).
+                <br><em>Следствие 2:</em> для трёх функций $(Z \cdot O \cdot V)' = Z'OV + ZO'V + ZOV'$.
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">3. Производная частного: $\left(\frac{U}{V}\right)' = \frac{U'V - UV'}{V^2}$ (при $V(x) \neq 0$)</span>
+                $$\Delta\left(\frac{U}{V}\right) = \frac{U + \Delta U}{V + \Delta V} - \frac{U}{V} = \frac{(U + \Delta U)V - U(V + \Delta V)}{V(V + \Delta V)} = \frac{\Delta U \cdot V - U \cdot \Delta V}{V(V + \Delta V)}$$
+                Делим на $\Delta x$ и переходим к пределу при $\Delta x \to 0$ (так как $V$ непрерывна, $\Delta V \to 0$):
+                $$\left(\frac{U}{V}\right)' = \lim_{\Delta x \to 0} \frac{\frac{\Delta U}{\Delta x} V - U \frac{\Delta V}{\Delta x}}{V(V + \Delta V)} = \frac{U'V - UV'}{V^2}$$
+                <em>Следствие:</em> $\left(\frac{C}{V}\right)' = -\frac{CV'}{V^2}$.
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">4. Производная композиции (сложной функции): $[f(\varphi(x))]' = f'_u(u) \cdot \varphi'_x(x)$</span>
+                <strong>Теорема (стр. 37–38 конспекта):</strong> если функция $u = \varphi(x)$ имеет производную в точке $x$, а функция $y = f(u)$ имеет производную в соответствующей точке $u = \varphi(x)$, то сложная функция $y = f(\varphi(x))$ дифференцируема в точке $x$, и её производная равна произведению производной внешней функции по промежуточному аргументу на производную промежуточного аргумента по $x$.
+                <br><strong>Доказательство:</strong> так как $y = f(u)$ дифференцируема в точке $u$, её приращение записывается в виде:
+                $$\Delta y = f'(u) \cdot \Delta u + \alpha(\Delta u) \cdot \Delta u$$
+                где $\alpha(\Delta u) \to 0$ при $\Delta u \to 0$ (и доопределим $\alpha(0) = 0$, чтобы формула работала и при $\Delta u = 0$). Разделим обе части на $\Delta x \neq 0$:
+                $$\frac{\Delta y}{\Delta x} = f'(u) \cdot \frac{\Delta u}{\Delta x} + \alpha(\Delta u) \cdot \frac{\Delta u}{\Delta x}$$
+                При $\Delta x \to 0$ в силу непрерывности $\varphi(x)$ имеем $\Delta u \to 0$, поэтому $\alpha(\Delta u) \to 0$, а $\frac{\Delta u}{\Delta x} \to u'(x) = \varphi'(x)$. Переходя к пределу, получаем $y'_x = f'(u) \cdot \varphi'(x)$.
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">5. Производная обратной функции: $\varphi'(y_0) = \frac{1}{f'(x_0)}$</span>
+                <strong>Теорема (стр. 38 конспекта):</strong> пусть строго монотонная и непрерывная на промежутке $X$ функция $y = f(x)$ имеет в точке $x_0$ конечную ненулевую производную $f'(x_0) \neq 0$. Тогда обратная функция $x = \varphi(y)$ дифференцируема в точке $y_0 = f(x_0)$, и её производная равна обратной величине производной исходной функции:
+                $$\varphi'(y_0) = \frac{1}{f'(x_0)} \quad \left(\text{или } x'_y = \frac{1}{y'_x}\right)$$
+                <strong>Доказательство:</strong> придадим $y_0$ приращение $\Delta y \neq 0$. В силу строгой монотонности обратной функции соответствующее приращение $\Delta x = \varphi(y_0 + \Delta y) - \varphi(y_0) \neq 0$, а в силу непрерывности $\varphi(y)$ при $\Delta y \to 0$ имеем $\Delta x \to 0$. Тогда:
+                $$\varphi'(y_0) = \lim_{\Delta y \to 0} \frac{\Delta x}{\Delta y} = \lim_{\Delta y \to 0} \frac{1}{\frac{\Delta y}{\Delta x}} = \frac{1}{\lim\limits_{\Delta x \to 0} \frac{\Delta y}{\Delta x}} = \frac{1}{f'(x_0)}$$
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразборы на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=gbc6EqVsFAQ" target="_blank" rel="noopener">Производная сложной и обратной функции (Борис Трушин)</a>
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=qwofY4D96XA" target="_blank" rel="noopener">Производная обратной функции — подробно (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 28 -->
+    <article class="ticket-card" id="q28">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 28</span>
+                <h3 class="ticket-title">Односторонние производные. Правосторонняя и левосторонняя производные, их связь с обычной</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Определение односторонних производных:</strong><br>
+                <strong>Правосторонней производной</strong> $f'_+(x_0)$ и <strong>левосторонней производной</strong> $f'_-(x_0)$ функции $y = f(x)$ в точке $x_0$ называются соответствующие односторонние пределы разностного отношения (если они существуют и конечны):
+                $$f'_+(x_0) = \lim_{\Delta x \to 0+0} \frac{f(x_0 + \Delta x) - f(x_0)}{\Delta x}, \qquad f'_-(x_0) = \lim_{\Delta x \to 0-0} \frac{f(x_0 + \Delta x) - f(x_0)}{\Delta x}$$
+            </div>
+
+            <p><strong>Геометрический смысл:</strong> $f'_+(x_0)$ равна угловому коэффициенту правой полукасательной к графику функции в точке $(x_0, f(x_0))$, а $f'_-(x_0)$ — угловому коэффициенту левой полукасательной.</p>
+
+            <div class="formula-box">
+                <strong>Теорема о связи односторонних производных с обычной производной:</strong><br>
+                Функция $y = f(x)$ имеет конечную производную $f'(x_0)$ в точке $x_0$ тогда и только тогда, когда в этой точке существуют обе конечные односторонние производные $f'_-(x_0)$ и $f'_+(x_0)$ и они равны между собой:
+                $$\exists f'(x_0) \iff \exists f'_-(x_0), \; \exists f'_+(x_0) \quad \text{и} \quad f'_-(x_0) = f'_+(x_0) = f'(x_0)$$
+                <em>Обоснование:</em> непосредственно вытекает из теоремы о связи двустороннего предела функции $\lim\limits_{\Delta x \to 0} \frac{\Delta y}{\Delta x}$ с её односторонними пределами.
+            </div>
+
+            <div class="example-box">
+                <span class="example-title">Классический пример (излом графика): $f(x) = |x|$ в точке $x_0 = 0$</span>
+                <ul>
+                    <li>Правосторонняя производная ($\Delta x > 0$): $f'_+(0) = \lim\limits_{\Delta x \to 0+0} \frac{|0 + \Delta x| - |0|}{\Delta x} = \lim\limits_{\Delta x \to 0+0} \frac{\Delta x}{\Delta x} = +1$.</li>
+                    <li>Левосторонняя производная ($\Delta x < 0$): $f'_-(0) = \lim\limits_{\Delta x \to 0-0} \frac{|0 + \Delta x| - |0|}{\Delta x} = \lim\limits_{\Delta x \to 0-0} \frac{-\Delta x}{\Delta x} = -1$.</li>
+                </ul>
+                Обе односторонние производные существуют и конечны, но $f'_-(0) \neq f'_+(0)$ ($-1 \neq +1$). Следовательно, в точке $x_0 = 0$ функция $f(x) = |x|$ <strong>не дифференцируема</strong> (на графике в начале координат имеется «угол» / излом).
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=gbc6EqVsFAQ" target="_blank" rel="noopener">Производная и дифференцируемость (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- РАЗДЕЛ V -->
+    <div class="section-banner">
+        <h2>Раздел V. Основные теоремы дифференциального исчисления</h2>
+    </div>
+
+    <!-- Вопрос 29 -->
+    <article class="ticket-card" id="q29">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 29</span>
+                <h3 class="ticket-title">Экстремум функции. Теорема Ферма (о необходимом условии экстремума)</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <p><strong>Определения локального экстремума (стр. 51–52 конспекта):</strong></p>
+            <ul>
+                <li>Точка $x_0 \in D(f)$ называется <strong>точкой локального максимума</strong> функции $y = f(x)$, если существует такая окрестность $U(x_0)$ точки $x_0$, что для всех $x \in U(x_0)$ выполняется неравенство $f(x) \le f(x_0)$.</li>
+                <li>Точка $x_1 \in D(f)$ называется <strong>точкой локального минимума</strong> функции $y = f(x)$, если существует такая окрестность $U(x_1)$ точки $x_1$, что для всех $x \in U(x_1)$ выполняется неравенство $f(x) \ge f(x_1)$.</li>
+                <li>Точки максимума и минимума называются <strong>точками экстремума</strong>, а значения функции в них — <strong>экстремумами</strong>. Все экстремумы носят <em>локальный</em> характер (могут не совпадать с глобальным наибольшим и наименьшим значениями на всём промежутке).</li>
+            </ul>
+
+            <div class="proof-box">
+                <span class="proof-title">Теорема Ферма (о необходимом условии экстремума, стр. 44–45 конспекта)</span>
+                <strong>Формулировка:</strong> если функция $y = f(x)$ определена в некоторой окрестности внутренней точки $x_0$ промежутка $X$, достигает в этой точке локального наибольшего или наименьшего значения (экстремума) и дифференцируема в точке $x_0$, то производная функции в этой точке равна нулю:
+                $$f'(x_0) = 0$$
+                <strong>Доказательство (для случая локального минимума):</strong>
+                <br>1. Так как $x_0$ — точка минимума, для достаточно малых приращений $\Delta x$ ($x_0 + \Delta x \in U(x_0)$) выполняется $f(x_0 + \Delta x) \ge f(x_0)$, следовательно, приращение функции неотрицательно: $\Delta y = f(x_0 + \Delta x) - f(x_0) \ge 0$ вне зависимости от знака $\Delta x$.
+                <br>2. Рассмотрим отношение $\frac{\Delta y}{\Delta x}$ для разных знаков $\Delta x$:
+                <ul>
+                    <li>при $\Delta x > 0$: $\frac{\Delta y}{\Delta x} \ge 0 \implies \lim\limits_{\Delta x \to 0+} \frac{\Delta y}{\Delta x} = f'_+(x_0) \ge 0$;</li>
+                    <li>при $\Delta x < 0$: $\frac{\Delta y}{\Delta x} \le 0 \implies \lim\limits_{\Delta x \to 0-} \frac{\Delta y}{\Delta x} = f'_-(x_0) \le 0$.</li>
+                </ul>
+                3. По условию функция $f(x)$ дифференцируема в точке $x_0$, значит её левосторонняя и правосторонняя производные равны $f'(x_0)$:
+                $$f'(x_0) = f'_+(x_0) \ge 0 \quad \text{и} \quad f'(x_0) = f'_-(x_0) \le 0 \implies f'(x_0) = 0$$
+                <em>(Для максимума доказательство аналогично: там $\Delta y \le 0$, откуда $f'_+(x_0) \le 0$ и $f'_-(x_0) \ge 0$, значит $f'(x_0) = 0$).</em>
+            </div>
+
+            <p><strong>Геометрический смысл теоремы Ферма (стр. 45 конспекта):</strong> в точке гладкого локального экстремума, достигаемого внутри промежутка $X$, касательная к графику функции горизонтальна (параллельна оси абсцисс $Ox$).</p>
+            <p><strong>Следствие (необходимое условие экстремума, стр. 52 конспекта):</strong> чтобы функция имела экстремум в точке $x_0$, необходимо, чтобы $f'(x_0) = 0$ или $f'(x_0)$ не существовала (такие точки называются <em>критическими</em>). Обратное неверно: например, для $y = x^3$ имеем $y'(0) = 0$, но экстремума в нуле нет.</p>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=np09VlUmQDc" target="_blank" rel="noopener">Теоремы о среднем: Ферма, Ролля, Лагранжа, Коши (Борис Трушин, 00:00)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 30 -->
+    <article class="ticket-card" id="q30">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 30</span>
+                <h3 class="ticket-title">Теорема Ролля</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Формулировка теоремы Ролля (стр. 46 конспекта):</strong><br>
+                Пусть функция $y = f(x)$ удовлетворяет трём условиям:
+                <ol>
+                    <li>непрерывна на замкнутом отрезке $[a, b]$;</li>
+                    <li>дифференцируема на открытом интервале $(a, b)$;</li>
+                    <li>на концах отрезка принимает равные значения: $f(a) = f(b)$.</li>
+                </ol>
+                Тогда внутри отрезка существует хотя бы одна точка $\xi \in (a, b)$, в которой производная функции равна нулю:
+                $$f'(\xi) = 0$$
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">Доказательство (стр. 46 конспекта)</span>
+                По второй теореме Вейерштрасса функция $f(x)$, непрерывная на отрезке $[a, b]$, достигает на нём своего наименьшего значения $m$ и наибольшего значения $M$. Возможны два случая:
+                <br><strong>Случай 1: $m = M$.</strong> Тогда функция $f(x)$ постоянна на всём отрезке $[a, b]$ ($f(x) \equiv \text{const}$). Производная константы равна нулю в любой точке, поэтому $f'(\xi) = 0$ для любого $\xi \in (a, b)$.
+                <br><strong>Случай 2: $m < M$.</strong> Так как по условию значения на концах отрезка равны ($f(a) = f(b)$), хотя бы одно из чисел $m$ или $M$ не равно $f(a)$ и $f(b)$, следовательно, оно достигается в некоторой <em>внутренней</em> точке $\xi \in (a, b)$ отрезка. В этой точке $\xi$ функция $f(x)$ имеет локальный экстремум и по условию дифференцируема в ней. По теореме Ферма $f'(\xi) = 0$. Теорема доказана.
+            </div>
+
+            <p><strong>Геометрический смысл теоремы Ролля (стр. 46 конспекта):</strong> если гладкая кривая начинается и заканчивается на одной и той же высоте ($f(a) = f(b)$), то на ней найдётся хотя бы одна точка, в которой касательная к графику параллельна оси абсцисс $Ox$.</p>
+            <p><strong>Существенность условий (стр. 47 конспекта):</strong> при нарушении хотя бы одного из трёх условий (непрерывность на концах, дифференцируемость внутри — как у $y = |x|$ на $[-1, 1]$, или равенство $f(a) = f(b)$) заключение теоремы может не выполняться.</p>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=np09VlUmQDc" target="_blank" rel="noopener">Теоремы о среднем: Ферма, Ролля, Лагранжа, Коши (Борис Трушин, 02:51)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 31 -->
+    <article class="ticket-card" id="q31">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 31</span>
+                <h3 class="ticket-title">Теорема Лагранжа. Геометрический смысл теоремы Лагранжа</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Формулировка теоремы Лагранжа (о конечных приращениях, стр. 47–48 конспекта):</strong><br>
+                Если функция $y = f(x)$:
+                <ol>
+                    <li>непрерывна на отрезке $[a, b]$;</li>
+                    <li>дифференцируема на интервале $(a, b)$,</li>
+                </ol>
+                то внутри отрезка существует хотя бы одна точка $\xi \in (a, b)$ такая, что:
+                $$f'(\xi) = \frac{f(b) - f(a)}{b - a} \quad \text{или в форме конечных приращений:} \quad f(b) - f(a) = f'(\xi) \cdot (b - a)$$
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">Доказательство (сведение к теореме Ролля, стр. 47–48 конспекта)</span>
+                Введём вспомогательную функцию $g(x)$ (геометрически — разность ординат кривой $y = f(x)$ и секущей $AB$):
+                $$g(x) = f(x) - \frac{f(b) - f(a)}{b - a} \cdot (x - a)$$
+                Проверим для функции $g(x)$ все три условия теоремы Ролля на отрезке $[a, b]$:
+                <ol>
+                    <li>$g(x)$ непрерывна на $[a, b]$ как разность непрерывных на $[a, b]$ функций ($f(x)$ и линейной функции);</li>
+                    <li>$g(x)$ дифференцируема на $(a, b)$ как разность дифференцируемых на $(a, b)$ функций, причём $g'(x) = f'(x) - \frac{f(b) - f(a)}{b - a}$;</li>
+                    <li>значения на концах отрезка равны:
+                        $$g(a) = f(a) - \frac{f(b) - f(a)}{b - a} \cdot 0 = f(a), \qquad g(b) = f(b) - \frac{f(b) - f(a)}{b - a} \cdot (b - a) = f(b) - f(b) + f(a) = f(a)$$
+                        то есть $g(a) = g(b)$.</li>
+                </ol>
+                По теореме Ролля существует хотя бы одна точка $\xi \in (a, b)$ такая, что $g'(\xi) = 0$, то есть:
+                $$f'(\xi) - \frac{f(b) - f(a)}{b - a} = 0 \implies f'(\xi) = \frac{f(b) - f(a)}{b - a}$$
+                Теорема доказана.
+            </div>
+
+            <p><strong>Геометрический смысл (стр. 48 конспекта):</strong> дробь $k_{AB} = \frac{f(b) - f(a)}{b - a} = \operatorname{tg} \alpha$ равна угловому коэффициенту хорды (секущей) $AB$, соединяющей концы графика $A(a, f(a))$ и $B(b, f(b))$, а $k_{\text{кас}} = f'(\xi)$ — угловому коэффициенту касательной к графику в точке с абсциссой $\xi$. Теорема утверждает, что на гладкой дуге $AB$ найдётся хотя бы одна внутренняя точка $\xi$, в которой касательная параллельна хорде $AB$.</p>
+            <p><strong>Механический смысл (стр. 48 конспекта):</strong> при движении по закону $f(t)$ на отрезке времени $[a, b]$ найдётся момент $\xi \in (a, b)$, в который мгновенная скорость $f'(\xi)$ равна средней скорости $\frac{f(b) - f(a)}{b - a}$.</p>
+            <p><strong>Следствие (критерий постоянства функции, стр. 48 конспекта):</strong> если $f'(x) = 0$ во всех точках промежутка $X$, то $f(x) \equiv \text{const}$ на $X$ (так как $f(x) - f(a) = f'(\xi)(x - a) = 0$).</p>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=np09VlUmQDc" target="_blank" rel="noopener">Теоремы о среднем: Ферма, Ролля, Лагранжа, Коши (Борис Трушин, 06:19)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 32 -->
+    <article class="ticket-card" id="q32">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 32</span>
+                <h3 class="ticket-title">Теорема Коши (обобщённая теорема о среднем)</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Формулировка теоремы Коши (стр. 49 конспекта):</strong><br>
+                Пусть две функции $y = f(x)$ и $y = g(x)$ удовлетворяют условиям:
+                <ol>
+                    <li>непрерывны на отрезке $[a, b]$;</li>
+                    <li>дифференцируемы на интервале $(a, b)$;</li>
+                    <li>$g'(x) \neq 0$ для всех $x \in (a, b)$ (откуда по теореме Ролля $g(b) \neq g(a)$).</li>
+                </ol>
+                Тогда внутри отрезка существует хотя бы одна точка $\xi \in (a, b)$ такая, что отношение приращений функций равно отношению их производных в этой точке:
+                $$\frac{f'(\xi)}{g'(\xi)} = \frac{f(b) - f(a)}{g(b) - g(a)}$$
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">Доказательство (стр. 49 конспекта)</span>
+                Составим вспомогательную функцию $h(x)$:
+                $$h(x) = [f(b) - f(a)] \cdot g(x) - [g(b) - g(a)] \cdot f(x)$$
+                Проверим для $h(x)$ условия теоремы Ролля на $[a, b]$:
+                <ol>
+                    <li>$h(x)$ непрерывна на $[a, b]$ как линейная комбинация непрерывных функций $f(x)$ и $g(x)$;</li>
+                    <li>$h(x)$ дифференцируема на $(a, b)$ как линейная комбинация дифференцируемых функций, причём $h'(x) = [f(b) - f(a)] \cdot g'(x) - [g(b) - g(a)] \cdot f'(x)$;</li>
+                    <li>проверим равенство значений на концах отрезка:
+                        $$h(a) = [f(b) - f(a)]g(a) - [g(b) - g(a)]f(a) = f(b)g(a) - g(b)f(a)$$
+                        $$h(b) = [f(b) - f(a)]g(b) - [g(b) - g(a)]f(b) = -f(a)g(b) + g(a)f(b) = h(a)$$</li>
+                </ol>
+                По теореме Ролля существует точка $\xi \in (a, b)$ такая, что $h'(\xi) = 0$:
+                $$[f(b) - f(a)] \cdot g'(\xi) - [g(b) - g(a)] \cdot f'(\xi) = 0$$
+                Разделив обе части на ненулевое произведение $g'(\xi) \cdot [g(b) - g(a)] \neq 0$, получаем формулу Коши:
+                $$\frac{f'(\xi)}{g'(\xi)} = \frac{f(b) - f(a)}{g(b) - g(a)}$$
+            </div>
+
+            <p><strong>Геометрический смысл (стр. 49 конспекта):</strong> если кривая задана параметрически уравнениями $x = g(t), \; y = f(t)$ при $t \in [a, b]$ и вектор скорости $(g'(t), f'(t))$ не обращается в нуль, то на дуге кривой существует точка $\xi$, в которой касательная параллельна хорде, соединяющей концы кривой.</p>
+            <p><strong>Замечание:</strong> при $g(x) = x$ ($g'(x) = 1$) теорема Коши переходит в теорему Лагранжа.</p>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=np09VlUmQDc" target="_blank" rel="noopener">Теоремы о среднем: Ферма, Ролля, Лагранжа, Коши (Борис Трушин, 10:24)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Вопрос 33 -->
+    <article class="ticket-card" id="q33">
+        <div class="ticket-header" onclick="toggleCard(this)">
+            <div class="ticket-title-wrap">
+                <span class="ticket-badge">Билет 33</span>
+                <h3 class="ticket-title">Правило Лопиталя</h3>
+            </div>
+            <span class="chevron">▼</span>
+        </div>
+        <div class="ticket-body">
+            <div class="formula-box">
+                <strong>Теорема (Правило Лопиталя — Бернулли, стр. 49–50 конспекта):</strong><br>
+                Пусть функции $f(x)$ и $g(x)$ дифференцируемы в проколотой окрестности точки $x_0$ (или при достаточно больших $|x|$), $g'(x) \neq 0$ в этой окрестности, и при $x \to x_0$ ($x \to \infty$) обе функции одновременно стремятся к нулю (неопределённость вида $\left[\frac{0}{0}\right]$ — отношение двух БМВ) или к бесконечности (неопределённость вида $\left[\frac{\infty}{\infty}\right]$ — отношение двух ББВ). Если существует конечный или бесконечный предел отношения их производных, то существует и предел отношения самих функций, причём они равны:
+                $$\lim_{x\to x_0(\infty)} \frac{f(x)}{g(x)} = \lim_{x\to x_0(\infty)} \frac{f'(x)}{g'(x)}$$
+            </div>
+
+            <div class="proof-box">
+                <span class="proof-title">Доказательство для случая $\left[\frac{0}{0}\right]$ при $x \to x_0$ (стр. 49–50 конспекта)</span>
+                1. По условию $\lim\limits_{x\to x_0} f(x) = 0$ и $\lim\limits_{x\to x_0} g(x) = 0$. Если функции не определены в самой точке $x_0$, доопределим их по непрерывности, положив $f(x_0) = 0$ и $g(x_0) = 0$.
+                <br>2. Для любого $x$ из рассматриваемой окрестности ($x \neq x_0$) на отрезке $[x_0, x]$ (или $[x, x_0]$) функции $f$ и $g$ непрерывны и дифференцируемы, а $g'(t) \neq 0$. По теореме Коши внутри этого отрезка найдётся точка $\xi \in (x_0, x)$ такая, что:
+                $$\frac{f(x)}{g(x)} = \frac{f(x) - f(x_0)}{g(x) - g(x_0)} = \frac{f'(\xi)}{g'(\xi)}$$
+                3. Устремим $x \to x_0$. Так как точка $\xi$ заключена между $x_0$ и $x$, по теореме о сжатой величине $\xi \to x_0$. В предположении непрерывности производных в точке $x_0$ (или переходя к пределу по отношению производных) получаем:
+                $$\lim_{x\to x_0} \frac{f(x)}{g(x)} = \lim_{x\to x_0} \frac{f'(\xi)}{g'(\xi)} = \lim_{\xi\to x_0} \frac{f'(\xi)}{g'(\xi)} = \lim_{x\to x_0} \frac{f'(x)}{g'(x)}$$
+                Аналогично правило доказывается для неопределённости $\left[\frac{\infty}{\infty}\right]$ и случая $x \to \infty$.
+            </div>
+
+            <div class="example-box">
+                <span class="example-title">Примеры и замечания из конспекта (стр. 50)</span>
+                <ul>
+                    <li><strong>Повторное применение:</strong> если отношение производных $\frac{f'(x)}{g'(x)}$ снова даёт неопределённость $\left[\frac{0}{0}\right]$ или $\left[\frac{\infty}{\infty}\right]$ и выполнены условия теоремы, правило Лопиталя можно применять повторно:
+                        $$\lim_{x\to\infty} \frac{x^3}{e^x} = \left[\frac{\infty}{\infty}\right] = \lim_{x\to\infty} \frac{3x^2}{e^x} = \lim_{x\to\infty} \frac{6x}{e^x} = \lim_{x\to\infty} \frac{6}{e^x} = 0$$
+                    </li>
+                    <li><strong>Пример для $\left[\frac{0}{0}\right]$:</strong> $\lim\limits_{x\to 2} \frac{x^2 - 4}{x^2 - 3x + 2} = \lim\limits_{x\to 2} \frac{2x}{2x - 3} = \frac{4}{1} = 4$.</li>
+                    <li><strong>Осторожно:</strong> правило работает только в одну сторону! Если $\lim \frac{f'(x)}{g'(x)}$ не существует, это не значит, что не существует исходный предел (например, $\lim\limits_{x\to\infty} \frac{x + \sin x}{x} = 1$, но $\lim\limits_{x\to\infty} \frac{1 + \cos x}{1}$ не существует).</li>
+                </ul>
+            </div>
+
+            <div class="yt-box">
+                <span class="yt-label">▶ Видеоразбор на YouTube</span>
+                <div class="yt-links">
+                    <a class="yt-link" href="http://www.youtube.com/watch?v=k-GRSf_8u3Y" target="_blank" rel="noopener">Правило Лопиталя (Борис Трушин)</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+</main>
+
+<script>
+    // Полная очистка любого постороннего текста до/внутри <html> и <body>
+    (function cleanDocument() {
+        const clean = () => {
+            // Чистим узлы вне <head> и <body>
+            Array.from(document.documentElement.childNodes).forEach(node => {
+                if (node.nodeType === Node.TEXT_NODE && node.textContent.trim().length > 0) {
+                    node.remove();
+                }
+            });
+            // Чистим лишние узлы внутри <body>
+            if (document.body) {
+                Array.from(document.body.childNodes).forEach(node => {
+                    if (node.nodeType === Node.TEXT_NODE) {
+                        if (node.textContent.trim().length > 0) node.remove();
+                    } else if (node.nodeType === Node.ELEMENT_NODE) {
+                        const tag = node.tagName.toLowerCase();
+                        if (!['aside', 'main', 'button', 'script', 'style'].includes(tag)) {
+                            node.remove();
+                        }
+                    }
+                });
+            }
+        };
+        clean();
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', clean);
+        }
+        window.addEventListener('load', clean);
+    })();
+
+    function toggleCard(headerEl) {
+        headerEl.parentElement.classList.toggle('collapsed');
+    }
+
+    function toggleAll(collapse) {
+        document.querySelectorAll('.ticket-card').forEach(card => {
+            if (collapse) {
+                card.classList.add('collapsed');
+            } else {
+                card.classList.remove('collapsed');
+            }
+        });
+    }
+
+    function filterTickets() {
+        const query = document.getElementById('searchInput').value.toLowerCase().trim();
+        document.querySelectorAll('.ticket-card').forEach(card => {
+            const text = card.innerText.toLowerCase();
+            if (text.includes(query)) {
+                card.classList.remove('hidden');
+            } else {
+                card.classList.add('hidden');
+            }
+        });
+    }
+
+    function toggleTheme() {
+        const root = document.documentElement;
+        const btn = document.getElementById('themeBtn');
+        if (root.getAttribute('data-theme') === 'dark') {
+            root.removeAttribute('data-theme');
+            btn.textContent = '🌙 Тёмная тема';
+        } else {
+            root.setAttribute('data-theme', 'dark');
+            btn.textContent = '☀️ Светлая тема';
+        }
+    }
+
+    function toggleSidebar() {
+        document.getElementById('sidebar').classList.toggle('open');
+    }
+
+    function closeSidebar() {
+        if (window.innerWidth <= 960) {
+            document.getElementById('sidebar').classList.remove('open');
+        }
+    }
+</script>
+
+</body>
+</html>
